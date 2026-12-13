@@ -1,0 +1,445 @@
+Cue,Time,Time_Sec,Position,Devices,Angle,Size,Address,Description
+186,08:00.414,480.414,3-Right,1,15,"3""",3C-5,Blue diadem w/tail
+187,09:20.380,560.38,3-Right,1,15,"3""",3C-6,Blue Chrysanthemum
+188,10:14.056,614.056,3-Right,1,15,"3""",3C-7,Silver Twinkling Kamuro w/ Tail
+189,10:16.516,616.516,3-Right,1,15,"3""",3C-8,Red Willow
+190,10:19.836,619.836,3-Right,1,15,"3""",3C-9,Red Peony w/ Palm Core
+191,10:48.646,648.646,3-Right,1,15,"3""",3C-A,Purple to Golden Peony
+192,11:07.183,667.183,3-Right,1,15,"3""",3C-B,Red & Silver Glittering
+193,11:10.426,670.426,3-Right,1,15,"3""",3C-C,Red & Silver Glittering
+194,11:13.426,673.426,3-Right,1,15,"3""",3C-D,Red & Silver Glittering
+195,11:16.436,676.436,3-Right,1,15,"3""",3C-E,Golden Wave
+196,11:17.631,677.631,3-Right,1,15,"3""",3D-0,Silver Wave to Blue
+197,11:19.436,679.436,3-Right,1,15,"3""",3D-1,Peanut Red/ Green (Peony)
+198,11:22.436,682.436,3-Right,1,15,"3""",3D-2,Crackling Dahlia w/ Tail
+199,11:25.446,685.446,3-Right,1,15,"3""",3D-3,Assorted Crackling w/ Whirl
+200,11:28.446,688.446,3-Right,1,15,"3""",3D-4,Assorted Crackling w/ Whirl
+201,11:31.456,691.456,3-Right,1,15,"3""",3D-5,Assorted Crackling w/ Whirl
+202,11:34.456,694.456,3-Right,1,15,"3""",3D-6,Crackling Dahlia w/ Tail
+203,11:37.456,697.456,3-Right,1,15,"3""",3D-7,Crackling Diadem
+204,14:27.746,867.746,3-Right,1,15,"3""",3D-8,Red Peony
+205,14:30.956,870.956,3-Right,1,15,"3""",3D-9,Green Peony
+206,14:34.206,874.206,3-Right,1,15,"3""",3D-A,Blue Peony
+207,14:37.106,877.106,3-Right,1,15,"3""",3D-B,Golden peony w/tail
+208,14:40.106,880.106,3-Right,1,15,"3""",3D-C,Green Peony
+209,14:47.448,887.448,3-Right,1,15,"3""",3D-D,"RWB Peony w/ ""Report"" & Tail"
+210,15:09.716,909.716,3-Right,1,15,"3""",3D-E,Red Heart w/tail
+211,01:39.880,99.88,4,1,0,"4""",44-0,Silver Strobe (Special)
+212,01:42.370,102.37,4,1,0,"4""",44-1,Red Peony
+213,01:44.860,104.86,4,1,0,"4""",44-2,Blue Peony
+214,01:47.360,107.36,4,1,0,"4""",44-3,Golden Peony
+215,01:49.850,109.85,4,1,0,"4""",44-4,Red & Blue Peony
+216,01:52.340,112.34,4,1,0,"4""",44-5,Color Diadem
+217,01:54.840,114.84,4,1,0,"4""",44-6,Color Diadem
+218,01:57.330,117.33,4,1,0,"4""",44-7,Blue Chrysanthemum
+219,01:59.830,119.83,4,1,0,"4""",44-8,Golden Chrysanthemum
+220,02:01.930,121.93,4,1,0,"4""",44-9,Red & Green Crossette
+221,03:56.256,236.256,4,1,0,"4""",44-A,Red Crown and Farfallas Ring Cyl
+222,03:56.256,236.256,4,1,0,"4""",44-B,Green Crown and Farfallas Ring Cyl
+223,03:58.016,238.016,4,1,0,"4""",44-C,Red Crown and Farfallas Ring Cyl
+224,03:58.016,238.016,4,1,0,"4""",44-D,Green Crown and Farfallas Ring Cyl
+225,04:15.680,255.68,4,1,0,"4""",44-E,Colors w/ Scatter Mine
+226,04:34.170,274.17,4,1,0,"4""",44-F,Half Red & Green Peony
+227,04:38.550,278.55,4,1,0,"4""",45-0,Blue Wave
+228,04:53.880,293.88,4,1,0,"4""",45-1,Blue Chrysanthemum
+229,04:56.070,296.07,4,1,0,"4""",45-2,Red Chrysanthemum
+230,04:59.240,299.24,4,1,0,"4""",45-3,Smile face w/tail
+231,05:47.310,347.31,4,1,0,"4""",45-4,Red Spike
+232,05:51.350,351.35,4,1,0,"4""",45-5,Smile face w/tail
+233,05:59.630,359.63,4,1,0,"4""",45-6,Smile face w/tail
+234,06:01.909,361.909,4,1,0,"4""",45-7,Half Red & Green Peony
+235,06:04.140,364.14,4,1,0,"4""",45-8,Red & Green Glittering
+236,06:57.710,417.71,4,1,0,"4""",45-9,Red Circle Stars w/ Silver Pistil (E)
+237,06:59.670,419.67,4,1,0,"4""",45-A,Red Circle Stars w/ Green Pistil
+238,07:04.820,424.82,4,1,0,"4""",45-B,Red to White Flashing
+239,08:05.240,485.24,4,1,0,"4""",45-C,Orange Peony
+240,08:08.540,488.54,4,1,0,"4""",45-D,Glittering Blue
+241,08:13.610,493.61,4,1,0,"4""",45-E,Blue Chrysanthemum
+242,08:16.260,496.26,4,1,0,"4""",45-F,Farfalla Mine Titanium Farfalla Sapphire Blue Stars
+243,08:18.660,498.66,4,1,0,"4""",46-0,Golden Peony
+244,08:20.486,500.486,4,1,0,"4""",46-1,Silver Peony
+245,08:23.229,503.229,4,1,0,"4""",46-2,Blue Scattering
+246,08:25.510,505.51,4,1,0,"4""",46-3,Blue Spider
+247,08:28.360,508.36,4,1,0,"4""",46-4,Blue Spider
+248,08:30.560,510.56,4,1,0,"4""",46-5,Blue Spider
+249,08:32.922,512.922,4,1,0,"4""",46-6,Blue diadem w/tail
+250,08:47.680,527.68,4,1,0,"4""",46-7,Blue Peony
+251,08:52.560,532.56,4,1,0,"4""",46-8,Blue Bees
+252,08:57.450,537.45,4,1,0,"4""",46-9,Blue Bees
+253,09:36.660,576.66,4,1,0,"4""",46-A,Blue Peony w/ Crossette Core
+254,09:44.061,584.061,4,1,0,"4""",46-B,Blue Peony w/ Silver Strobe Pistil
+255,11:02.529,662.529,4,1,0,"4""",46-C,Orange Strobe (Special)
+256,11:04.380,664.38,4,1,0,"4""",46-D,Green Strobe (Special)
+257,11:07.183,667.183,4,1,0,"4""",46-E,Red & Silver Glittering
+258,11:10.426,670.426,4,1,0,"4""",46-F,Red & Silver Glittering
+259,11:40.796,700.796,4,1,0,"4""",47-0,Red & Blue Peony
+260,11:43.146,703.146,4,1,0,"4""",47-1,Golden Peony
+261,11:45.506,705.506,4,1,0,"4""",47-2,Glittering Gold
+262,11:50.216,710.216,4,1,0,"4""",47-3,Silver Peony
+263,11:52.576,712.576,4,1,0,"4""",47-4,Color Dahlia White Strobe Pistil
+264,12:13.974,733.974,4,1,0,"4""",47-5,Red & Green Crossette
+265,12:29.845,749.845,4,1,0,"4""",47-6,Peanut Red / Red (Peony)
+266,12:31.503,751.503,4,1,0,"4""",47-7,Peanut Red / Silver (Peony)
+267,12:33.111,753.111,4,1,0,"4""",47-8,Peanut Red / Red (Peony)
+268,12:38.166,758.166,4,1,0,"4""",47-9,Red Peony w/ Silver Strobe Pistil
+269,12:42.186,762.186,4,1,0,"4""",47-A,Red Peony w/ Silver Strobe Pistil
+270,12:46.206,766.206,4,1,0,"4""",47-B,Glittering Green
+271,12:50.226,770.226,4,1,0,"4""",47-C,Silver Flashing Ring
+272,12:54.936,774.936,4,1,0,"4""",47-D,Red & Green Crossing Circle Chrysanthemum
+273,12:56.796,776.796,4,1,0,"4""",47-E,Report w/ Titanium Flowers (E)
+274,12:58.896,778.896,4,1,0,"4""",47-F,Red & Green Crossing Circle Chrysanthemum
+275,13:01.046,781.046,4,1,0,"4""",48-0,Blue Peony
+276,13:05.656,785.656,4,1,0,"4""",48-1,Glittering Gold
+277,13:07.966,787.966,4,1,0,"4""",48-2,Red Spike
+278,13:17.196,797.196,4,1,0,"4""",48-3,Red to White Flashing
+279,13:19.506,799.506,4,1,0,"4""",48-4,Red to White Flashing
+280,13:24.126,804.126,4,1,0,"4""",48-5,Glittering Green
+281,13:26.126,806.126,4,1,0,"4""",48-6,Red Scattering
+282,13:49.576,829.576,4,1,0,"4""",48-7,Golden Peony
+283,13:53.696,833.696,4,1,0,"4""",48-8,Glittering Blue
+284,13:57.826,837.826,4,1,0,"4""",48-9,Crazy Scream (E)
+285,14:01.956,841.956,4,1,0,"4""",48-A,Glittering Color
+286,14:06.076,846.076,4,1,0,"4""",48-B,Report w/ Titanium Flowers (E)
+287,14:12.266,852.266,4,1,0,"4""",48-C,Golden Coconut tree
+288,14:16.396,856.396,4,1,0,"4""",48-D,Glittering Green
+289,14:27.746,867.746,4,1,0,"4""",48-E,Red Mine
+290,14:30.956,870.956,4,1,0,"4""",48-F,Red Mine
+291,14:34.206,874.206,4,1,0,"4""",49-0,Red Mine
+292,14:37.106,877.106,4,1,0,"4""",49-1,Red Mine
+293,14:40.106,880.106,4,1,0,"4""",49-2,Red Crossette Mine
+294,14:43.556,883.556,4,1,0,"4""",49-3,Diamond Screamer w/ Report
+295,14:44.896,884.896,4,1,0,"4""",49-4,Diamond Screamer w/ Report
+296,14:51.128,891.128,4,1,0,"4""",49-5,Report w/ Titanium Flowers (E)
+297,14:51.654,891.654,4,1,0,"4""",49-6,Report w/ Titanium Flowers (E)
+298,14:52.180,892.18,4,1,0,"4""",49-7,Report w/ Titanium Flowers (E)
+299,14:54.214,894.214,4,1,0,"4""",49-8,Red to White Flashing
+300,14:55.754,895.754,4,1,0,"4""",49-9,Silver Diadem
+301,14:57.350,897.35,4,1,0,"4""",49-A,Red Diadem
+302,14:58.929,898.929,4,1,0,"4""",49-B,Silver Wave to Red to Blue
+303,15:25.096,925.096,4,1,0,"4""",49-C,Red & Blue Peony
+304,15:27.116,927.116,4,1,0,"4""",49-D,Glittering Gold
+305,15:31.156,931.156,4,1,0,"4""",49-E,Golden Chrysanthemum
+306,15:33.176,933.176,4,1,0,"4""",49-F,White Twinkling Chrys
+307,15:35.196,935.196,4,1,0,"4""",4A-0,White Twinkling Chrys
+308,16:21.346,981.346,4,1,0,"4""",4A-1,Purple Peony
+309,16:23.696,983.696,4,1,0,"4""",4A-2,Green Chrysanthemum w/ Tail
+310,16:26.046,986.046,4,1,0,"4""",4A-3,Color Peony
+311,16:28.396,988.396,4,1,0,"4""",4A-4,Purple Peony w/ Silver Strobe Pistil
+312,16:31.046,991.046,4,1,0,"4""",4A-5,Blue Peony
+313,16:35.456,995.456,4,1,0,"4""",4A-6,Thousands of Variegated Chrysanthemum
+314,17:13.176,1033.176,4,1,0,"4""",4A-7,Silver Crown
+315,17:14.196,1034.196,4,1,0,"4""",4A-8,Silver Crown
+316,17:15.096,1035.096,4,1,0,"4""",4A-9,Silver Crown
+317,17:15.096,1035.096,4,1,0,"4""",4A-A,Silver Crown
+318,17:12.166,1032.166,4,1,0,"4""",4A-B,Silver Coconut Tree Mine
+319,17:16.066,1036.066,4,1,0,"4""",4A-C,Silver Crown
+320,17:13.176,1033.176,4,1,0,"4""",4A-D,Silver Coconut Tree Mine
+321,17:15.096,1035.096,4,1,0,"4""",4A-E,Silver Coconut Tree Mine
+322,17:16.066,1036.066,4,1,0,"4""",4A-F,8 Color Christmas Tree Mine
+323,02:01.930,121.93,4-Left,1,-15,"4""",40-0,Red & Green Crossette
+324,03:43.560,223.56,4-Left,1,-15,"4""",40-1,Red Spider
+325,03:56.256,236.256,4-Left,1,-15,"4""",40-2,Red Crown and Farfallas Ring Cyl
+326,03:56.256,236.256,4-Left,1,-15,"4""",40-3,Green Crown and Farfallas Ring Cyl
+327,03:58.016,238.016,4-Left,1,-15,"4""",40-4,Red Crown and Farfallas Ring Cyl
+328,03:58.016,238.016,4-Left,1,-15,"4""",40-5,Green Crown and Farfallas Ring Cyl
+329,04:15.680,255.68,4-Left,1,-15,"4""",40-6,Colors w/ Scatter Mine
+330,04:58.440,298.44,4-Left,1,-15,"4""",40-7,Smile face w/tail
+331,05:37.465,337.465,4-Left,1,-15,"4""",40-8,Green Willow
+332,05:50.730,350.73,4-Left,1,-15,"4""",40-9,Smile face w/tail
+333,05:58.830,358.83,4-Left,1,-15,"4""",40-A,Smile face w/tail
+334,06:06.669,366.669,4-Left,1,-15,"4""",40-B,Red & Green Glittering
+335,07:02.220,422.22,4-Left,1,-15,"4""",40-C,Red Heart W/Tail
+336,08:02.640,482.64,4-Left,1,-15,"4""",40-D,Silver Lion With Blue Pistil w/Tail (Cylinder Shell)
+337,08:11.140,491.14,4-Left,1,-15,"4""",40-E,Blue Peony w/ Silver Strobe Pistil
+338,08:22.191,502.191,4-Left,1,-15,"4""",40-F,Blue Scattering
+339,08:37.910,517.91,4-Left,1,-15,"4""",41-0,Silver Lion With Blue Pistil w/Tail (Cylinder Shell)
+340,08:42.790,522.79,4-Left,1,-15,"4""",41-1,Glittering Blue
+341,08:57.450,537.45,4-Left,1,-15,"4""",41-2,Silver Bees
+342,09:10.326,550.326,4-Left,1,-15,"4""",41-3,Strobe Chrysanthemum Wave Lemon w/ Red Pistil
+343,09:35.230,575.23,4-Left,1,-15,"4""",41-4,Blue Peony w/ Crossette Core
+344,09:43.130,583.13,4-Left,1,-15,"4""",41-5,Blue Peony w/ Silver Strobe Pistil
+345,09:48.454,588.454,4-Left,1,-15,"4""",41-6,Report w/ Titanium Flowers (E)
+346,11:00.435,660.435,4-Left,1,-15,"4""",41-7,Lemon Strobe (Special)
+347,11:52.576,712.576,4-Left,1,-15,"4""",41-8,Color Dahlia White Strobe Pistil
+348,12:13.974,733.974,4-Left,1,-15,"4""",41-9,Red & Green Crossette
+349,12:54.936,774.936,4-Left,1,-15,"4""",41-A,Red & Green Crossing Circle Chrysanthemum
+350,12:56.796,776.796,4-Left,1,-15,"4""",41-B,Report w/ Titanium Flowers (E)
+351,12:58.896,778.896,4-Left,1,-15,"4""",41-C,Red & Green Crossing Circle Chrysanthemum
+352,13:07.966,787.966,4-Left,1,-15,"4""",41-D,Red Spike
+353,13:09.628,789.628,4-Left,1,-15,"4""",41-E,Red Comet Tail (PRESSED Tiger Tail)
+354,13:14.896,794.896,4-Left,1,-15,"4""",41-F,Half Silver & Red Peony
+355,14:04.016,844.016,4-Left,1,-15,"4""",42-0,Red Comet Tail (PRESSED Tiger Tail)
+356,14:27.746,867.746,4-Left,1,-15,"4""",42-1,Red Mine
+357,14:30.956,870.956,4-Left,1,-15,"4""",42-2,Red Mine
+358,14:34.206,874.206,4-Left,1,-15,"4""",42-3,Red Mine
+359,14:37.106,877.106,4-Left,1,-15,"4""",42-4,Red Mine
+360,14:40.106,880.106,4-Left,1,-15,"4""",42-5,Green Crossette Mine
+361,14:43.556,883.556,4-Left,1,-15,"4""",42-6,Diamond Screamer w/ Report
+362,14:44.896,884.896,4-Left,1,-15,"4""",42-7,Diamond Screamer w/ Report
+363,15:29.136,929.136,4-Left,1,-15,"4""",42-8,Blue Chrysanthemum
+364,16:06.426,966.426,4-Left,1,-15,"4""",42-9,Brocade With Orange Special Strobe Ring With Blue
+365,16:10.296,970.296,4-Left,1,-15,"4""",42-A,Three Stage Big Silver Chrysanthemum w/ Coconut
+366,17:13.176,1033.176,4-Left,1,-15,"4""",42-B,Silver Crown
+367,17:14.196,1034.196,4-Left,1,-15,"4""",42-C,Silver Crown
+368,17:15.096,1035.096,4-Left,1,-15,"4""",42-D,Silver Crown
+369,17:15.096,1035.096,4-Left,1,-15,"4""",42-E,Silver Crown
+370,17:12.166,1032.166,4-Left,1,-15,"4""",42-F,Silver Coconut Tree Mine
+371,17:16.066,1036.066,4-Left,1,-15,"4""",43-0,Silver Crown
+372,17:13.176,1033.176,4-Left,1,-15,"4""",43-1,Silver Coconut Tree Mine
+373,17:15.096,1035.096,4-Left,1,-15,"4""",43-2,Silver Coconut Tree Mine
+374,17:16.066,1036.066,4-Left,1,-15,"4""",43-3,8 Color Christmas Tree Mine
+375,02:01.930,121.93,4-Right,1,15,"4""",4B-0,Red & Green Crossette
+376,03:43.560,223.56,4-Right,1,15,"4""",4B-1,Red Spider
+377,03:56.256,236.256,4-Right,1,15,"4""",4B-2,Red Crown and Farfallas Ring Cyl
+378,03:56.256,236.256,4-Right,1,15,"4""",4B-3,Green Crown and Farfallas Ring Cyl
+379,03:58.016,238.016,4-Right,1,15,"4""",4B-4,Red Crown and Farfallas Ring Cyl
+380,03:58.016,238.016,4-Right,1,15,"4""",4B-5,Green Crown and Farfallas Ring Cyl
+381,04:15.680,255.68,4-Right,1,15,"4""",4B-6,Colors w/ Scatter Mine
+382,05:00.190,300.19,4-Right,1,15,"4""",4B-7,Smile face w/tail
+383,05:38.433,338.433,4-Right,1,15,"4""",4B-8,Green Willow
+384,05:52.460,352.46,4-Right,1,15,"4""",4B-9,Smile face w/tail
+385,06:00.720,360.72,4-Right,1,15,"4""",4B-A,Smile face w/tail
+386,06:05.335,365.335,4-Right,1,15,"4""",4B-B,Red & Green Glittering
+387,07:02.220,422.22,4-Right,1,15,"4""",4B-C,Red Heart W/Tail
+388,08:02.640,482.64,4-Right,1,15,"4""",4B-D,Silver Lion With Blue Pistil w/Tail (Cylinder Shell)
+389,08:11.140,491.14,4-Right,1,15,"4""",4B-E,Blue Peony w/ Silver Strobe Pistil
+390,08:37.910,517.91,4-Right,1,15,"4""",4B-F,Silver Lion With Blue Pistil w/Tail (Cylinder Shell)
+391,08:42.790,522.79,4-Right,1,15,"4""",4C-0,Glittering Blue
+392,08:57.450,537.45,4-Right,1,15,"4""",4C-1,Silver Bees
+393,09:08.609,548.609,4-Right,1,15,"4""",4C-2,Strobe Chrysanthemum Wave Lemon w/ Red Pistil
+394,09:38.090,578.09,4-Right,1,15,"4""",4C-3,Blue Peony w/ Crossette Core
+395,09:42.289,582.289,4-Right,1,15,"4""",4C-4,Blue Chrysanthemum
+396,09:45.083,585.083,4-Right,1,15,"4""",4C-5,Blue Peony w/ Silver Strobe Pistil
+397,09:45.862,585.862,4-Right,1,15,"4""",4C-6,Blue Peony w/ Silver Strobe Pistil
+398,09:46.790,586.79,4-Right,1,15,"4""",4C-7,Blue Peony w/ Silver Strobe Pistil
+399,09:48.454,588.454,4-Right,1,15,"4""",4C-8,Report w/ Titanium Flowers (E)
+400,11:52.576,712.576,4-Right,1,15,"4""",4C-9,Color Dahlia White Strobe Pistil
+401,12:13.974,733.974,4-Right,1,15,"4""",4C-A,Red & Green Crossette
+402,12:54.936,774.936,4-Right,1,15,"4""",4C-B,Red & Green Crossing Circle Chrysanthemum
+403,12:56.796,776.796,4-Right,1,15,"4""",4C-C,Report w/ Titanium Flowers (E)
+404,12:58.896,778.896,4-Right,1,15,"4""",4C-D,Red & Green Crossing Circle Chrysanthemum
+405,13:07.966,787.966,4-Right,1,15,"4""",4C-E,Red Spike
+406,13:09.628,789.628,4-Right,1,15,"4""",4C-F,Red Comet Tail (PRESSED Tiger Tail)
+407,13:14.896,794.896,4-Right,1,15,"4""",4D-0,Half Silver & Red Peony
+408,14:04.016,844.016,4-Right,1,15,"4""",4D-1,Red Comet Tail (PRESSED Tiger Tail)
+409,14:27.746,867.746,4-Right,1,15,"4""",4D-2,Red Mine
+410,14:30.956,870.956,4-Right,1,15,"4""",4D-3,Red Mine
+411,14:34.206,874.206,4-Right,1,15,"4""",4D-4,Red Mine
+412,14:37.106,877.106,4-Right,1,15,"4""",4D-5,Red Mine
+413,14:40.106,880.106,4-Right,1,15,"4""",4D-6,Green Crossette Mine
+414,14:43.556,883.556,4-Right,1,15,"4""",4D-7,Diamond Screamer w/ Report
+415,14:44.896,884.896,4-Right,1,15,"4""",4D-8,Diamond Screamer w/ Report
+416,16:06.426,966.426,4-Right,1,15,"4""",4D-9,Brocade With Orange Special Strobe Ring With Blue
+417,16:10.296,970.296,4-Right,1,15,"4""",4D-A,Three Stage Big Silver Chrysanthemum w/ Coconut
+418,17:13.176,1033.176,4-Right,1,15,"4""",4D-B,Silver Crown
+419,17:14.196,1034.196,4-Right,1,15,"4""",4D-C,Silver Crown
+420,17:15.096,1035.096,4-Right,1,15,"4""",4D-D,Silver Crown
+421,17:15.096,1035.096,4-Right,1,15,"4""",4D-E,Silver Crown
+422,17:12.166,1032.166,4-Right,1,15,"4""",4D-F,Silver Coconut Tree Mine
+423,17:16.066,1036.066,4-Right,1,15,"4""",4E-0,Silver Crown
+424,17:13.176,1033.176,4-Right,1,15,"4""",4E-1,Silver Coconut Tree Mine
+425,17:15.096,1035.096,4-Right,1,15,"4""",4E-2,Silver Coconut Tree Mine
+426,17:16.066,1036.066,4-Right,1,15,"4""",4E-3,8 Color Christmas Tree Mine
+427,02:04.190,124.19,5,1,0,"5""",53-0,Three Stage Big Silver Chrys w/ Coconut Pistil
+428,02:06.520,126.52,5,1,0,"5""",53-1,Three Stage Big Silver Chrys w/ Coconut Pistil
+429,02:12.260,132.26,5,1,0,"5""",53-2,Brocade Crown
+430,02:14.340,134.34,5,1,0,"5""",53-3,Thousands of Silver Strobe (SOS) w/ Tail
+431,04:00.850,240.85,5,1,0,"5""",53-4,Silver Strobe (Special)
+432,04:02.350,242.35,5,1,0,"5""",53-5,Silver Strobe (Special)
+433,06:10.480,370.48,5,1,0,"5""",53-6,Red to White Flashing
+434,06:55.360,415.36,5,1,0,"5""",53-7,Red To Silver Strobe
+435,07:22.440,442.44,5,1,0,"5""",53-8,White Twinkling Chrys
+436,07:25.790,445.79,5,1,0,"5""",53-9,Red To Blue Peony
+437,07:28.240,448.24,5,1,0,"5""",53-A,Red Ring Shape White Strobe
+438,07:32.140,452.14,5,1,0,"5""",53-B,5 Color Kamuro (Red/Green/Blue/Yellow/Purple)
+439,09:00.326,540.326,5,1,0,"5""",53-C,Blue Scattering
+440,09:02.786,542.786,5,1,0,"5""",53-D,Dahlia Blue
+441,09:05.810,545.81,5,1,0,"5""",53-E,Blue & Silver Glittering
+442,09:12.500,552.5,5,1,0,"5""",53-F,Brocade Blue
+443,09:16.460,556.46,5,1,0,"5""",54-0,Brocade Blue
+444,09:25.945,565.945,5,1,0,"5""",54-1,Orange Peony
+445,09:32.360,572.36,5,1,0,"5""",54-2,Dahlia Blue
+446,11:57.033,717.033,5,1,0,"5""",54-3,Green Peony
+447,11:59.702,719.702,5,1,0,"5""",54-4,Silver Peony
+448,12:03.100,723.1,5,1,0,"5""",54-5,Orange Peony
+449,12:06.741,726.741,5,1,0,"5""",54-6,Dancing Butterfly
+450,12:09.734,729.734,5,1,0,"5""",54-7,Dancing Butterfly
+451,12:36.156,756.156,5,1,0,"5""",54-8,"Assorted Go Getters (Green, Red, Purple, Yellow)"
+452,12:40.176,760.176,5,1,0,"5""",54-9,Saturn Ring & Dark Peony
+453,12:44.196,764.196,5,1,0,"5""",54-A,Glittering Red To Silver
+454,12:48.216,768.216,5,1,0,"5""",54-B,Tourbillon + Multicolour Go Getters
+455,12:52.236,772.236,5,1,0,"5""",54-C,Silver Flashing Ring
+456,13:12.586,792.586,5,1,0,"5""",54-D,Tourbillon + Red Go Getter
+457,13:21.816,801.816,5,1,0,"5""",54-E,Glittering Red To Silver
+458,13:27.706,807.706,5,1,0,"5""",54-F,Brocade Ghost Double Wheel Double Time Rain
+459,14:14.336,854.336,5,1,0,"5""",55-0,Silver Wave to Red to Blue
+460,14:18.456,858.456,5,1,0,"5""",55-1,Glittering Red To Silver
+461,15:37.886,937.886,5,1,0,"5""",55-2,Dahlia Green
+462,15:41.216,941.216,5,1,0,"5""",55-3,Dahlia Golden
+463,15:44.556,944.556,5,1,0,"5""",55-4,Green Scattering
+464,15:47.886,947.886,5,1,0,"5""",55-5,Purple Peony
+465,15:51.226,951.226,5,1,0,"5""",55-6,Red Scattering
+466,15:54.556,954.556,5,1,0,"5""",55-7,Green Chrysanthemum
+467,16:01.736,961.736,5,1,0,"5""",55-8,Red & Green Crossette
+468,16:22.526,982.526,5,1,0,"5""",55-9,Half Silver & Red Peony
+469,16:24.876,984.876,5,1,0,"5""",55-A,Dahlia Green
+470,16:27.226,987.226,5,1,0,"5""",55-B,Blue Chrysanthemum
+471,16:29.576,989.576,5,1,0,"5""",55-C,Yellow Peony
+472,16:30.306,990.306,5,1,0,"5""",55-D,Silver Peony
+473,16:31.776,991.776,5,1,0,"5""",55-E,Orange Peony
+474,16:32.516,992.516,5,1,0,"5""",55-F,Purple Peony
+475,16:33.246,993.246,5,1,0,"5""",56-0,Pink Peony
+476,16:33.986,993.986,5,1,0,"5""",56-1,Thousands of Red Strobe (SOS) w/ Tail
+477,16:34.716,994.716,5,1,0,"5""",56-2,Thousands of Red Strobe (SOS) w/ Tail
+478,16:36.186,996.186,5,1,0,"5""",56-3,Thousands of Fire diety
+479,16:41.146,1001.146,5,1,0,"5""",56-4,Green Peony
+480,16:43.716,1003.716,5,1,0,"5""",56-5,Green Peony
+481,16:46.286,1006.286,5,1,0,"5""",56-6,Half Red & Green Peony
+482,16:48.856,1008.856,5,1,0,"5""",56-7,Red Chrysanthemum
+483,16:51.426,1011.426,5,1,0,"5""",56-8,Green Strobe (Special)
+484,16:54.006,1014.006,5,1,0,"5""",56-9,Green Strobe (Special)
+485,17:14.196,1034.196,5,1,0,"5""",56-A,Silver Coconut Tree Mine
+486,17:18.146,1038.146,5,1,0,"5""",56-B,Silver Crown
+487,02:12.260,132.26,5-Left,1,-15,"5""",50-0,Brocade Crown
+488,02:14.340,134.34,5-Left,1,-15,"5""",50-1,Thousands of Silver Strobe (SOS) w/ Tail
+489,05:05.140,305.14,5-Left,1,-15,"5""",50-2,Half Red & Green Peony
+490,05:47.310,347.31,5-Left,1,-15,"5""",50-3,Red Spike
+491,07:19.877,439.877,5-Left,1,-15,"5""",50-4,Five Rings
+492,07:32.140,452.14,5-Left,1,-15,"5""",50-5,5 Color Kamuro (Red/Green/Blue/Yellow/Purple)
+493,09:05.810,545.81,5-Left,1,-15,"5""",50-6,Blue & Silver Glittering
+494,09:22.308,562.308,5-Left,1,-15,"5""",50-7,Blue Chrysanthemum
+495,09:28.360,568.36,5-Left,1,-15,"5""",50-8,Blue diadem w/tail
+496,09:30.930,570.93,5-Left,1,-15,"5""",50-9,Dahlia Blue
+497,09:39.530,579.53,5-Left,1,-15,"5""",50-A,Ghost Ring(Blue To Red To Big Chrys Flower)
+498,13:27.706,807.706,5-Left,1,-15,"5""",50-B,Brocade Ghost Double Wheel Double Time Rain
+499,13:51.636,831.636,5-Left,1,-15,"5""",50-C,Ghost Football
+500,13:55.766,835.766,5-Left,1,-15,"5""",50-D,Pink Peony
+501,13:59.886,839.886,5-Left,1,-15,"5""",50-E,Yellow Peony
+502,14:08.146,848.146,5-Left,1,-15,"5""",50-F,Dahlia Green
+503,14:10.206,850.206,5-Left,1,-15,"5""",51-0,Dahlia Red
+504,14:21.389,861.389,5-Left,1,-15,"5""",51-1,Tourbillon + Multicolour Go Getters
+505,15:37.886,937.886,5-Left,1,-15,"5""",51-2,Dahlia Green
+506,15:41.216,941.216,5-Left,1,-15,"5""",51-3,Dahlia Golden
+507,15:44.556,944.556,5-Left,1,-15,"5""",51-4,Red Scattering
+508,15:47.886,947.886,5-Left,1,-15,"5""",51-5,Purple Peony
+509,15:51.226,951.226,5-Left,1,-15,"5""",51-6,Green Scattering
+510,15:54.556,954.556,5-Left,1,-15,"5""",51-7,Green Chrysanthemum
+511,16:01.736,961.736,5-Left,1,-15,"5""",51-8,Red & Green Crossette
+512,16:14.196,974.196,5-Left,1,-15,"5""",51-9,Three Layer Chrys.
+513,16:18.002,978.002,5-Left,1,-15,"5""",51-A,Three Layer Chrys.
+514,16:36.186,996.186,5-Left,1,-15,"5""",51-B,Thousands of Fire diety
+515,16:41.146,1001.146,5-Left,1,-15,"5""",51-C,Green Peony
+516,16:43.716,1003.716,5-Left,1,-15,"5""",51-D,Green Peony
+517,16:46.286,1006.286,5-Left,1,-15,"5""",51-E,Half Red & Green Peony
+518,16:48.856,1008.856,5-Left,1,-15,"5""",51-F,Green Chrysanthemum
+519,16:51.426,1011.426,5-Left,1,-15,"5""",52-0,Green Strobe (Special)
+520,16:54.006,1014.006,5-Left,1,-15,"5""",52-1,Green Strobe (Special)
+521,17:14.196,1034.196,5-Left,1,-15,"5""",52-2,Silver Coconut Tree Mine
+522,17:18.146,1038.146,5-Left,1,-15,"5""",52-3,Silver Crown
+523,02:12.260,132.26,5-Right,1,15,"5""",57-0,Brocade Crown
+524,02:14.340,134.34,5-Right,1,15,"5""",57-1,Thousands of Silver Strobe (SOS) w/ Tail
+525,05:05.140,305.14,5-Right,1,15,"5""",57-2,Half Red & Green Peony
+526,05:47.310,347.31,5-Right,1,15,"5""",57-3,Red Spike
+527,07:19.877,439.877,5-Right,1,15,"5""",57-4,Five Rings
+528,07:32.140,452.14,5-Right,1,15,"5""",57-5,5 Color Kamuro (Red/Green/Blue/Yellow/Purple)
+529,09:05.810,545.81,5-Right,1,15,"5""",57-6,Blue & Silver Glittering
+530,09:22.308,562.308,5-Right,1,15,"5""",57-7,Blue Chrysanthemum
+531,09:28.360,568.36,5-Right,1,15,"5""",57-8,Blue diadem w/tail
+532,09:33.466,573.466,5-Right,1,15,"5""",57-9,Dahlia Blue
+533,09:39.530,579.53,5-Right,1,15,"5""",57-A,Ghost Ring(Blue To Red To Big Chrys Flower)
+534,13:27.706,807.706,5-Right,1,15,"5""",57-B,Brocade Ghost Double Wheel Double Time Rain
+535,13:51.636,831.636,5-Right,1,15,"5""",57-C,Ghost Football
+536,13:55.766,835.766,5-Right,1,15,"5""",57-D,Pink Peony
+537,13:59.886,839.886,5-Right,1,15,"5""",57-E,Yellow Peony
+538,14:08.146,848.146,5-Right,1,15,"5""",57-F,Dahlia Green
+539,14:10.206,850.206,5-Right,1,15,"5""",58-0,Dahlia Red
+540,14:21.389,861.389,5-Right,1,15,"5""",58-1,Tourbillon + Multicolour Go Getters
+541,15:37.886,937.886,5-Right,1,15,"5""",58-2,Dahlia Green
+542,15:41.216,941.216,5-Right,1,15,"5""",58-3,Dahlia Golden
+543,15:44.556,944.556,5-Right,1,15,"5""",58-4,Red Scattering
+544,15:47.886,947.886,5-Right,1,15,"5""",58-5,Purple Peony
+545,15:51.226,951.226,5-Right,1,15,"5""",58-6,Green Scattering
+546,15:54.556,954.556,5-Right,1,15,"5""",58-7,Green Chrysanthemum
+547,16:01.736,961.736,5-Right,1,15,"5""",58-8,Red & Green Crossette
+548,16:14.196,974.196,5-Right,1,15,"5""",58-9,Three Layer Chrys.
+549,16:18.002,978.002,5-Right,1,15,"5""",58-A,Three Layer Chrys.
+550,16:36.186,996.186,5-Right,1,15,"5""",58-B,Thousands of Fire diety
+551,16:41.146,1001.146,5-Right,1,15,"5""",58-C,Green Peony
+552,16:43.716,1003.716,5-Right,1,15,"5""",58-D,Green Peony
+553,16:46.286,1006.286,5-Right,1,15,"5""",58-E,Half Red & Green Peony
+554,16:48.856,1008.856,5-Right,1,15,"5""",58-F,Green Chrysanthemum
+555,16:51.426,1011.426,5-Right,1,15,"5""",59-0,Green Strobe (Special)
+556,16:54.006,1014.006,5-Right,1,15,"5""",59-1,Green Strobe (Special)
+557,17:14.196,1034.196,5-Right,1,15,"5""",59-2,Silver Coconut Tree Mine
+558,17:18.146,1038.146,5-Right,1,15,"5""",59-3,Silver Crown
+559,02:08.270,128.27,6,1,0,"6""",61-0,Blue To Red Ghost Shell
+560,02:10.220,130.22,6,1,0,"6""",61-1,Blue To Red Ghost Shell
+561,04:04.500,244.5,6,1,0,"6""",61-2,Silver Strobe (Special)
+562,04:06.460,246.46,6,1,0,"6""",61-3,Silver Strobe (Special)
+563,04:08.723,248.723,6,1,0,"6""",61-4,Thousands of Silver Strobe (SOS) w/ Tail
+564,05:08.220,308.22,6,1,0,"6""",61-5,Red Willow Green Willow Double Rings
+565,06:09.880,369.88,6,1,0,"6""",61-6,Red to White Flashing
+566,07:36.160,456.16,6,1,0,"6""",61-7,Neon Dahlia Willow
+567,09:23.740,563.74,6,1,0,"6""",61-8,Orange Peony
+568,09:28.360,568.36,6,1,0,"6""",61-9,Blue Diadem
+569,11:58.246,718.246,6,1,0,"6""",61-A,Purple Peony
+570,12:01.563,721.563,6,1,0,"6""",61-B,Yellow Peony
+571,15:39.546,939.546,6,1,0,"6""",61-C,Red Chrysanthemum
+572,15:42.886,942.886,6,1,0,"6""",61-D,Red Ring Shape White Strobe w/tail
+573,15:46.216,946.216,6,1,0,"6""",61-E,Silver Scattering
+574,15:49.556,949.556,6,1,0,"6""",61-F,Color Dahlia White Strobe Pistil
+575,15:52.896,952.896,6,1,0,"6""",62-0,Margarita Fuchsia Strobe Rays w/ White Strobe Pistil
+576,16:01.736,961.736,6,1,0,"6""",62-1,Crackling Willow
+577,16:57.146,1017.146,6,1,0,"6""",62-2,Golden & Silver Glittering
+578,16:58.796,1018.796,6,1,0,"6""",62-3,Shape White Strobe with Purple Strobe Pistil w/tail
+579,17:00.446,1020.446,6,1,0,"6""",62-4,Green Strobe (Special)
+580,17:02.096,1022.096,6,1,0,"6""",62-5,Crown Royal Crossettes (Green)
+581,17:15.866,1035.866,6,1,0,"6""",62-6,Silver Crown
+582,17:18.986,1038.986,6,1,0,"6""",62-7,Silver Crown
+583,06:09.280,369.28,6-Left,1,-15,"6""",60-0,Red to White Flashing
+584,07:36.160,456.16,6-Left,1,-15,"6""",60-1,Neon Dahlia Willow
+585,12:04.718,724.718,6-Left,1,-15,"6""",60-2,Red To Silver Peony
+586,12:08.035,728.035,6-Left,1,-15,"6""",60-3,Red To Silver Peony
+587,12:11.405,731.405,6-Left,1,-15,"6""",60-4,Red To Silver Peony
+588,14:23.556,863.556,6-Left,1,-15,"6""",60-5,Ghost Ring(Blue To Red To Big Chrys Flower)
+589,16:01.736,961.736,6-Left,1,-15,"6""",60-6,Crackling Willow
+590,17:00.446,1020.446,6-Left,1,-15,"6""",60-7,Red Strobe (Special)
+591,17:02.096,1022.096,6-Left,1,-15,"6""",60-8,Crown Royal Crossettes (Red)
+592,17:15.866,1035.866,6-Left,1,-15,"6""",60-9,Silver Crown
+593,17:18.986,1038.986,6-Left,1,-15,"6""",60-A,Silver Crown
+594,06:10.480,370.48,6-Right,1,15,"6""",63-0,Red to White Flashing
+595,07:36.160,456.16,6-Right,1,15,"6""",63-1,Neon Dahlia Willow
+596,12:04.718,724.718,6-Right,1,15,"6""",63-2,Red To Silver Peony
+597,12:08.035,728.035,6-Right,1,15,"6""",63-3,Red To Silver Peony
+598,12:11.405,731.405,6-Right,1,15,"6""",63-4,Red To Silver Peony
+599,14:23.556,863.556,6-Right,1,15,"6""",63-5,Ghost Ring(Blue To Red To Big Chrys Flower)
+600,16:01.736,961.736,6-Right,1,15,"6""",63-6,Crackling Willow
+601,17:00.446,1020.446,6-Right,1,15,"6""",63-7,Red Strobe (Special)
+602,17:02.096,1022.096,6-Right,1,15,"6""",63-8,Crown Royal Crossettes (Red)
+603,17:15.866,1035.866,6-Right,1,15,"6""",63-9,Silver Crown
+604,17:18.986,1038.986,6-Right,1,15,"6""",63-A,Silver Crown
+605,02:18.540,138.54,Cakes,1,0,"1""",21-0,100s Red Glittering Willow Double Layer Flower
+606,03:15.700,195.7,Cakes,1,0,"1.25""",21-1,25s Green Crossette (4/1)
+607,04:16.640,256.64,Cakes,1,0,"0.75""",21-2,300s Silver Lion Red Crossette Double Z
+608,05:10.980,310.98,Cakes,1,0,"0.75""",21-3,300s Red White Glittering Chrysanthemum (fan)
+609,06:12.180,372.18,Cakes,1,0,"1""",21-4,100s Brocade Crown Horse Tail
+610,07:42.025,462.025,Cakes,1,0,"0.5""",21-5,600s Brocade Blue Fan
+611,09:51.176,591.176,Cakes,1,0,"0.5""",21-6,600s Purple in Brocade Crown
+612,10:58.616,658.616,Cakes,1,0,"0.5""",21-7,600s Whistling & Salute (Change To Crackling) (Fan)
+613,12:17.566,737.566,Cakes,1,0,"0.5""",21-8,600s Assorted Color Stars (Fan)
+614,13:30.206,810.206,Cakes,1,0,"0.75""",21-9,300s Color Flying Dragon (H)
+615,16:40.286,1000.286,Finale-2.5,10,FAN,"2.5""",70-0,All Red Peony (Finale Chain of 10) w/tail
+616,16:41.286,1001.286,Finale-2.5,10,FAN,"2.5""",70-1,All Blue Peony (Finale Chain of 10) w/tail
+617,16:42.286,1002.286,Finale-2.5,10,FAN,"2.5""",70-2,All Red Peony (Finale Chain of 10) w/tail
+618,16:43.286,1003.286,Finale-2.5,10,FAN,"2.5""",70-3,All Blue Peony (Finale Chain of 10) w/tail
+619,16:44.286,1004.286,Finale-2.5,10,FAN,"2.5""",70-4,All Red Peony (Finale Chain of 10) w/tail
+620,15:56.536,956.536,Finale-3,10,FAN,"3""",71-0,All Green Peony (Finale Chain of 10) w/tail
+621,15:57.536,957.536,Finale-3,10,FAN,"3""",71-1,All Red Peony (Finale Chain of 10) w/tail
+622,15:58.536,958.536,Finale-3,10,FAN,"3""",71-2,All Green Peony (Finale Chain of 10) w/tail
+623,15:59.536,959.536,Finale-3,10,FAN,"3""",71-3,All Red Peony (Finale Chain of 10) w/tail
+624,16:00.536,960.536,Finale-3,10,FAN,"3""",71-4,All Green Peony (Finale Chain of 10) w/tail
+625,16:45.486,1005.486,Finale-3,10,FAN,"3""",71-5,All Green Peony (Finale Chain of 10) w/tail
+626,16:46.406,1006.406,Finale-3,10,FAN,"3""",71-6,All Red Peony (Finale Chain of 10) w/tail
+627,16:47.326,1007.326,Finale-3,10,FAN,"3""",71-7,All Green Peony (Finale Chain of 10) w/tail
+628,16:48.246,1008.246,Finale-3,10,FAN,"3""",71-8,All Red Peony (Finale Chain of 10) w/tail
+629,16:49.176,1009.176,Finale-3,10,FAN,"3""",71-9,All Green Peony (Finale Chain of 10) w/tail

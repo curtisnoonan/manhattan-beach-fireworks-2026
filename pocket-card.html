@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+<title>S26 Ultra Show-Night Pocket Card — MB Fireworks 2026</title>
+<style>
+  :root {
+    --bg: #05080f; --card: #0d1422; --card2: #080d17; --border: #1f304a;
+    --accent: #38bdf8; --seafoam: #7ec8c0; --amber: #fbbf24; --green: #22c55e;
+    --red: #f43f5e; --text: #e2e8f0; --muted: #94a3b8;
+  }
+  body.night-red {
+    --bg: #040000; --card: #120303; --card2: #0a0101; --border: #3d1111;
+    --accent: #ef4444; --seafoam: #f87171; --amber: #f97316; --green: #dc2626;
+    --red: #ef4444; --text: #fecaca; --muted: #b91c1c;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
+  body {
+    background: var(--bg); color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+    padding: 10px 11px 44px; max-width: 540px; margin: 0 auto; line-height: 1.38;
+  }
+
+  /* STICKY HEADER */
+  .topbar {
+    position: sticky; top: 6px; z-index: 20;
+    background: rgba(13, 20, 34, 0.94); backdrop-filter: blur(10px);
+    border: 1px solid var(--border); border-radius: 14px;
+    padding: 10px 12px; margin-bottom: 10px;
+    box-shadow: 0 8px 26px rgba(0,0,0,0.65);
+  }
+  body.night-red .topbar { background: rgba(18, 3, 3, 0.96); }
+  .top-row { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+  .title h1 { font-size: 15px; font-weight: 900; letter-spacing: 0.1px; }
+  .title p { font-size: 10.5px; color: var(--amber); margin-top: 1px; font-weight: 600; }
+  .btn-row { display: flex; gap: 5px; flex-shrink: 0; }
+  .btn {
+    background: rgba(255,255,255,0.07); color: var(--text); border: 1px solid var(--border);
+    border-radius: 8px; padding: 7px 10px; font-size: 11.5px; font-weight: 800; cursor: pointer;
+  }
+  .btn.primary { background: var(--accent); color: #04101d; border-color: var(--accent); }
+  .btn.red-on { background: #7f1d1d; color: #fecaca; border-color: #ef4444; }
+
+  /* 2-SECOND MODE SWITCHER */
+  .mode-switch {
+    display: grid; grid-template-columns: 1fr 1fr; gap: 6px; margin-top: 9px;
+    background: var(--card2); border: 1px solid var(--border); border-radius: 11px; padding: 4px;
+  }
+  .mode-btn {
+    border: 1px solid transparent; border-radius: 8px; padding: 8px 6px;
+    background: transparent; color: var(--muted); cursor: pointer; text-align: center;
+    transition: all 0.14s ease;
+  }
+  .mode-btn .mt { font-size: 12px; font-weight: 900; display: block; }
+  .mode-btn .ms { font-size: 10px; display: block; margin-top: 1px; opacity: 0.85; }
+  .mode-btn.active {
+    background: rgba(56,189,248,0.18); border-color: var(--accent); color: #fff;
+    box-shadow: 0 0 12px rgba(56,189,248,0.2);
+  }
+  body.night-red .mode-btn.active { background: rgba(239,68,68,0.22); color: #fecaca; box-shadow: none; }
+
+  /* COUNTDOWN BANNER */
+  .countdown {
+    background: linear-gradient(135deg, rgba(56,189,248,0.11), rgba(251,191,36,0.09));
+    border: 1px solid var(--border); border-radius: 12px; padding: 10px 12px;
+    display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 10px;
+  }
+  .cd-lbl { font-size: 9.5px; text-transform: uppercase; letter-spacing: 0.6px; color: var(--muted); font-weight: 800; }
+  .cd-sub { font-size: 12px; font-weight: 700; margin-top: 1px; }
+  .cd-val { font-size: 20px; font-weight: 900; font-variant-numeric: tabular-nums; color: var(--amber); }
+
+  /* CARDS */
+  .card {
+    background: var(--card); border: 1px solid var(--border); border-radius: 13px;
+    padding: 12px 13px; margin-bottom: 10px;
+  }
+  .card h2 {
+    font-size: 11px; text-transform: uppercase; letter-spacing: 0.85px;
+    color: var(--accent); margin-bottom: 8px; display: flex; justify-content: space-between; align-items: center;
+  }
+  .badge {
+    font-size: 9.5px; font-weight: 800; padding: 2px 7px; border-radius: 99px;
+    background: rgba(34,197,94,0.16); color: #86efac; border: 1px solid rgba(34,197,94,0.4);
+  }
+  body.night-red .badge { background: rgba(239,68,68,0.18); color: #fca5a5; border-color: #7f1d1d; }
+
+  /* SUB-POST SELECTOR (MODE A) */
+  .post-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 5px; margin-bottom: 9px; }
+  .post-btn {
+    background: var(--card2); border: 1px solid var(--border); border-radius: 8px;
+    padding: 7px 8px; color: var(--muted); font-size: 11px; font-weight: 700;
+    text-align: left; cursor: pointer;
+  }
+  .post-btn span { display: block; font-size: 9.5px; font-weight: 600; opacity: 0.8; margin-top: 1px; }
+  .post-btn.active { border-color: var(--amber); color: #fff; background: rgba(251,191,36,0.12); }
+
+  /* DIAL GRID */
+  .dial-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; }
+  .dial {
+    background: var(--card2); border: 1px solid var(--border);
+    border-radius: 9px; padding: 8px 5px; text-align: center;
+  }
+  .dial.hi { border-color: var(--amber); }
+  .dial .k { font-size: 9.5px; color: var(--muted); text-transform: uppercase; font-weight: 700; }
+  .dial .v { font-size: 15px; font-weight: 900; color: #fff; margin-top: 2px; font-variant-numeric: tabular-nums; }
+  body.night-red .dial .v { color: #fecaca; }
+  .dial .s { font-size: 9px; color: var(--seafoam); margin-top: 2px; font-weight: 600; }
+
+  /* VISUAL FRAMING GUIDE */
+  .vf-box {
+    position: relative; width: 100%; aspect-ratio: 16 / 9; margin-top: 9px;
+    background: linear-gradient(180deg, #040711 0%, #0a1528 70%, #10253f 85%, #1f2228 100%);
+    border: 1.5px solid var(--accent); border-radius: 9px; overflow: hidden;
+  }
+  body.night-red .vf-box { background: linear-gradient(180deg, #060000 0%, #1a0303 82%, #290606 100%); }
+  .vf-grid {
+    position: absolute; inset: 0;
+    background-image:
+      linear-gradient(to right, rgba(255,255,255,0.15) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(255,255,255,0.15) 1px, transparent 1px);
+    background-size: 33.333% 33.333%;
+  }
+  .vf-horiz {
+    position: absolute; left: 0; right: 0; border-top: 1.5px dashed var(--seafoam);
+  }
+  .vf-horiz span {
+    position: absolute; right: 6px; top: -15px; font-size: 9.5px; font-weight: 800;
+    background: rgba(0,0,0,0.75); color: var(--seafoam); padding: 1px 5px; border-radius: 4px;
+  }
+  .vf-rh {
+    position: absolute; width: 14px; height: 14px; transform: translate(-50%, 50%);
+    background: #22c55e; border: 2px solid #fff; border-radius: 50%;
+    box-shadow: 0 0 10px #22c55e;
+  }
+  .vf-rh-lbl {
+    position: absolute; transform: translate(-50%, 100%); font-size: 9px; font-weight: 800;
+    color: #fff; background: rgba(0,0,0,0.7); padding: 1px 4px; border-radius: 3px; white-space: nowrap;
+  }
+  .vf-burst {
+    position: absolute; left: 50%; top: 12%; transform: translateX(-50%);
+    width: 66%; height: 58%; border: 1.5px dashed rgba(251,191,36,0.55); border-radius: 50% 50% 24% 24%;
+    display: flex; align-items: center; justify-content: center; text-align: center;
+    font-size: 10px; font-weight: 800; color: var(--amber); padding: 6px;
+  }
+  .vf-cap {
+    position: absolute; top: 5px; left: 7px; font-size: 9.5px; font-weight: 800;
+    color: #fff; background: rgba(0,0,0,0.65); padding: 2px 6px; border-radius: 4px;
+  }
+
+  /* CALLOUTS & BULLETS */
+  .warn-box {
+    margin-top: 8px; padding: 8px 10px; border-radius: 9px; font-size: 11.5px;
+    background: rgba(244,63,94,0.1); border: 1px solid rgba(244,63,94,0.38); color: #fecdd3;
+  }
+  .info-box {
+    margin-top: 8px; padding: 8px 10px; border-radius: 9px; font-size: 11.5px;
+    background: rgba(56,189,248,0.09); border: 1px solid rgba(56,189,248,0.3); color: #e0f2fe;
+  }
+  body.night-red .warn-box, body.night-red .info-box {
+    background: rgba(239,68,68,0.12); border-color: #7f1d1d; color: #fecaca;
+  }
+
+  /* CHECKLIST */
+  .chk-item {
+    display: flex; align-items: flex-start; gap: 10px; padding: 9px 4px;
+    border-bottom: 1px solid rgba(255,255,255,0.06); cursor: pointer; font-size: 13px;
+  }
+  .chk-item:last-child { border-bottom: none; }
+  .chk-item input { width: 22px; height: 22px; margin-top: 1px; accent-color: var(--green); flex-shrink: 0; }
+  .chk-item.done span { text-decoration: line-through; opacity: 0.48; }
+  .t-tag {
+    display: inline-block; font-size: 10px; font-weight: 900; padding: 1px 5px; border-radius: 4px;
+    background: rgba(251,191,36,0.18); color: var(--amber); margin-right: 5px; font-variant-numeric: tabular-nums;
+  }
+
+  /* SHOW CUE TIMESTAMPS */
+  .cue-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 5px; font-size: 11px; }
+  .cue-chip {
+    background: var(--card2); border: 1px solid var(--border); border-radius: 7px; padding: 6px 8px;
+  }
+  .cue-chip b { color: var(--amber); font-variant-numeric: tabular-nums; display: block; font-size: 11.5px; }
+  .cue-chip.hot { border-color: rgba(244,63,94,0.55); background: rgba(244,63,94,0.08); }
+
+  details summary { cursor: pointer; font-size: 11.5px; font-weight: 800; color: var(--seafoam); padding: 2px 0; }
+  details .det-body { margin-top: 7px; font-size: 12px; color: var(--text); }
+  details .det-body li { margin: 4px 0 4px 16px; }
+
+  .foot-row { display: flex; justify-content: space-between; align-items: center; margin-top: 8px; gap: 8px; }
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="top-row">
+    <div class="title">
+      <h1>S26 Ultra Pocket Card — MB 2026</h1>
+      <p>Sun Dec 13 · 7:00 PM · 59°F Clear · 7 mph NE · 0.2ft Low Tide (6:32)</p>
+    </div>
+    <div class="btn-row">
+      <button class="btn" id="btn-red">Red</button>
+      <button class="btn primary" id="btn-copy">Copy</button>
+    </div>
+  </div>
+  <div class="mode-switch">
+    <button class="mode-btn active" id="m-btn-a" data-mode="A">
+      <span class="mt">Mode A ★ Beach Control</span>
+      <span class="ms">13th St / Gate · 0.6x (f/1.9)</span>
+    </button>
+    <button class="mode-btn" id="m-btn-b" data-mode="B">
+      <span class="mt">Mode B · 16th St Sand</span>
+      <span class="ms">Full Clear View · 1x (f/1.4)</span>
+    </button>
+  </div>
+</div>
+
+<div class="countdown">
+  <div>
+    <div class="cd-lbl" id="cd-lbl">Countdown to 7:00 PM Launch (PST)</div>
+    <div class="cd-sub">Wipe lens <b>6:57 PM</b> · Hit Record <b>6:59:00 PM</b></div>
+  </div>
+  <div class="cd-val" id="cd-clock">--:--:--</div>
+</div>
+
+<!-- SPOT & FRAMING CARD -->
+<div class="card">
+  <h2><span id="spot-title">1. Beach Control Post &amp; Framing</span><span class="badge" id="spot-badge">ZERO CLIP</span></h2>
+
+  <div class="post-grid" id="post-picker">
+    <button class="post-btn" data-post="gate">North Pier Gate<span>~100 ft N · 236° · +25°</span></button>
+    <button class="post-btn" data-post="tight">Tight Perimeter<span>~150 ft N · 227° · +26°</span></button>
+    <button class="post-btn active" data-post="13th">★ 13th St Perimeter<span>~230 ft N · 217° · +25°</span></button>
+    <button class="post-btn" data-post="14th">13.5–14th Outer<span>~360 ft N · 207° · +23°</span></button>
+  </div>
+
+  <div class="dial-grid">
+    <div class="dial hi"><div class="k">Compass</div><div class="v" id="d-comp">217° SW</div><div class="s" id="d-dist">~585 ft to 6"</div></div>
+    <div class="dial hi"><div class="k">Tilt UP</div><div class="v" id="d-tilt">+25°</div><div class="s" id="d-hor">Horizon ~19%</div></div>
+    <div class="dial"><div class="k">Tripod</div><div class="v" id="d-tri">Low Col.</div><div class="s" id="d-tri-s">Inside Tape Line</div></div>
+  </div>
+
+  <div class="vf-box">
+    <div class="vf-grid"></div>
+    <div class="vf-cap" id="vf-cap">0.6x · 16:9 · EIS OFF · 106° × 74°</div>
+    <div class="vf-burst" id="vf-burst">6" APEX + ±15° WINGS<br>100% INSIDE FRAME</div>
+    <div class="vf-horiz" id="vf-horiz" style="bottom:19%;"><span>HORIZON ~19%</span></div>
+    <div class="vf-rh" id="vf-rh" style="left:59%;bottom:20%;"></div>
+    <div class="vf-rh-lbl" id="vf-rh-lbl" style="left:59%;bottom:20%;">Roundhouse Tree</div>
+  </div>
+
+  <div class="warn-box" id="spot-warn"></div>
+</div>
+
+<!-- EXACT S26 ULTRA PRO VIDEO DIALS -->
+<div class="card">
+  <h2><span>2. S26 Ultra Pro Video Lock</span><span class="badge" id="ev-badge">9.34 EV</span></h2>
+  <div class="dial-grid">
+    <div class="dial hi"><div class="k">Lens</div><div class="v" id="p-lens">0.6x</div><div class="s" id="p-lens-s">13mm f/1.9</div></div>
+    <div class="dial"><div class="k">Res / FPS</div><div class="v" id="p-res">UHD 30</div><div class="s" id="p-res-s">or 60 · 16:9</div></div>
+    <div class="dial hi"><div class="k">ISO</div><div class="v">50</div><div class="s">Manual Lock</div></div>
+    <div class="dial hi"><div class="k">SPEED</div><div class="v" id="p-sh">1/90</div><div class="s" id="p-sh-s">1/125 @ 60fps</div></div>
+    <div class="dial hi"><div class="k">FOCUS</div><div class="v">1.0 ∞</div><div class="s" id="p-foc-s">MANDATORY Lock</div></div>
+    <div class="dial"><div class="k">WB / MIC</div><div class="v" id="p-wb">4000K</div><div class="s" id="p-mic">Rear · -8 dB</div></div>
+  </div>
+  <div class="info-box" id="dial-note"></div>
+</div>
+
+<!-- ONE-TIME MENU SETUP + UPLOAD -->
+<div class="card">
+  <h2><span>3. One-Time Menu &amp; Cleanup Upload</span><span>Samsung Camera</span></h2>
+  <div style="font-size:12px;line-height:1.48;">
+    • <b>Codec:</b> <b>HEVC ON</b> (8-bit SDR, ~30% faster on beach 5G) — or <b>H.264</b> only if editing on older PC.<br>
+    • <b>Turn ALL OFF:</b> <b>HDR10+</b> · <b>Samsung Log</b> · <b>APV</b> · <b>Auto FPS</b> · <b>Video Stabilization (EIS)</b> · <b>360 Audio Recording</b>.<br>
+    • <b>Buds 3 (Galaxy Wearable):</b> Set <b>Noise Controls → OFF</b> (stops wind rush &amp; mortar-blast ANC popping; never select BT/BT Mix mic).<br>
+    • <b>Turn ON:</b> <b>Grid &amp; Level</b> · <b>Camera Assistant → Video Softening: Medium</b> · <b>Do Not Disturb</b> · Brightness ~30%.<br>
+    • <b>7:21 PM Instant Upload:</b> <b>Gallery → Edit → Trim → Save as copy → Share → YouTube (Unlisted)</b> + plug into battery bank during strike.
+  </div>
+</div>
+
+<!-- TAP-TO-CHECK RUN OF SHOW -->
+<div class="card">
+  <h2><span>4. Tap-to-Check Run-of-Show</span><span id="chk-prog">0/9</span></h2>
+  <div id="checklist"></div>
+  <div class="foot-row">
+    <span style="font-size:11px;color:var(--muted);" id="mode-save-note">Saved offline for Mode A</span>
+    <button class="btn" id="btn-reset" style="padding:5px 9px;font-size:11px;">Reset Checks</button>
+  </div>
+</div>
+
+<!-- KEY SHOW MOMENTS -->
+<div class="card">
+  <h2><span>5. Show Cue Milestones (7:00 PM Start)</span><span>444 Mapped</span></h2>
+  <div class="cue-grid">
+    <div class="cue-chip"><b>00:00 – 01:39</b>Cues #1–#185 Opener</div>
+    <div class="cue-chip"><b>01:39 / 02:04</b>4" Intro (44-0) &amp; 5"/6"</div>
+    <div class="cue-chip"><b>03:56 &amp; 03:58</b>6-Shell Crown Cyl Waves</div>
+    <div class="cue-chip"><b>04:58 / 07:02</b>Smile Faces &amp; Red Hearts</div>
+    <div class="cue-chip"><b>14:27 – 14:52</b>Red Mines + Screamers</div>
+    <div class="cue-chip"><b>15:56 – 16:00</b>3" Finale FAN Wave (71)</div>
+    <div class="cue-chip hot"><b>16:37 (Mode B)</b>Optional 1/125 → 1/180</div>
+    <div class="cue-chip hot"><b>16:40 – 17:18</b>Grand Finale + Tree Mines</div>
+  </div>
+</div>
+
+<!-- PIER WRAP-UP QA -->
+<div class="card">
+  <details>
+    <summary>Pre-Dusk Pier QA Wrap-Up (Before 4:46 PM Sunset) ▾</summary>
+    <div class="det-body">
+      <ul>
+        <li><b>Foil-cap unbagged kraft mouths</b> after wiring: <code>40-0/1</code>, <code>41-6/9/A/B/C/D</code>, <code>47-F</code>, <code>49-0..2</code>, <code>49-5..7</code> (blocks sunset ocean mist).</li>
+        <li><b>Verify out-of-order finale hexes</b> on continuity: <code>42-F</code>, <code>43-1</code>, <code>4A-B</code>, <code>4A-D</code>, <code>4D-F</code>, <code>4E-1</code> fire at <code>17:12–17:13</code> before lower addresses.</li>
+        <li><b>Crew access:</b> Wear FA shirt/badge so MBPD lets you straight back through the pier gate at 7:22 PM (MB Blvd/Ocean Dr closed until 11 PM).</li>
+      </ul>
+    </div>
+  </details>
+</div>
+
+<script>
+const POSTS_A = {
+  gate:  { name: "North Pier Gate (~100 ft N)", comp: "236° SW", dist: "~670 ft to 6\"", tilt: "+25°", hor: 19, rhX: 53, rhY: 19, mic: "Rear · -10 dB" },
+  tight: { name: "Tight Perimeter (~150 ft N)", comp: "227° SW", dist: "~570 ft to 6\"", tilt: "+26°", hor: 17, rhX: 56, rhY: 19, mic: "Rear · -9 dB" },
+  "13th":{ name: "13th St Perimeter (~230 ft N)", comp: "217° SW", dist: "~585 ft to 6\"", tilt: "+25°", hor: 19, rhX: 59, rhY: 20, mic: "Rear · -8 dB" },
+  "14th":{ name: "13.5–14th Outer (~360 ft N)", comp: "207° SW", dist: "~650 ft to 6\"", tilt: "+23°", hor: 22, rhX: 61, rhY: 23, mic: "Rear · -8 dB" }
+};
+
+const CHECKS = {
+  A: [
+    ["6:25 PM", "Menus: HEVC ON (or H.264) · HDR10+/Log/APV/360 Audio OFF · Auto FPS OFF · EIS OFF · Grid+Level ON · Video Softening Medium"],
+    ["6:30 PM", "Claim NORTH beach control (upwind of 7 mph NE) · Buds 3 Noise Controls → OFF (Wearable app) · Do Not Disturb ON · >12 GB free"],
+    ["6:45 PM", "Plant tripod INSIDE crew tape line, 30+ ft landward of active foam · Collapse center column all the way down (0.6x has no OIS)"],
+    ["6:48 PM", "Pro Video → 0.6x · UHD 30 @ 1/90 (or UHD 60 @ 1/125) · ISO 50 · WB 4000K · Lock MIC to REAR (-8 to -10 dB) — confirm NOT BT/BT Mix"],
+    ["6:50 PM", "MANDATORY: Lock manual FOCUS 1.0 on Roundhouse lights while bright — verify bulbs are pin-sharp"],
+    ["6:53 PM", "Tilt UP +25° (horizon just below bottom 1/3 line, ~19%; Roundhouse just right of center) · Lock head tight"],
+    ["6:57 PM", "Wipe salt mist off 0.6x lens with dry microfiber cloth · Turn FA radio down or step 5 ft away when keying"],
+    ["6:59:00", "Hit Record (volume key) · 100% hands-off during show — focus on beach control!"],
+    ["7:21 PM", "Stop after 17:18 Silver Crowns · Gallery Trim → Save as copy → Share to YouTube (Unlisted) + plug into power bank"]
+  ],
+  B: [
+    ["6:25 PM", "Menus: HEVC ON (or H.264) · HDR10+/Log/APV/360 Audio OFF · Auto FPS OFF · EIS OFF · Grid+Level ON · Video Softening Medium"],
+    ["6:30 PM", "Buds 3 Noise Controls → OFF (Wearable app) · Do Not Disturb ON · Brightness ~30% · >12 GB free · Wear FA shirt/badge"],
+    ["6:45 PM", "Walk past blue lifeguard tower to 16th St firm damp sand — stay 30–40 ft ABOVE active foam (rising tide after 6:32 PM)"],
+    ["6:48 PM", "Pro Video → 1x (f/1.4) · UHD 60 @ 1/125 (or UHD 30 @ 1/125 or hands-off 1/180) · ISO 50 · WB 4000K · Lock MIC to REAR (-6 dB) — confirm NOT BT/BT Mix"],
+    ["6:50 PM", "Lock manual FOCUS 1.0 on Roundhouse Christmas tree lights — check white bulb tint at 4000K (nudge 4200K if needed)"],
+    ["6:53 PM", "Aim 177° S · Tilt UP +18.5°–19° (horizon bottom 10–12%, Roundhouse lower-right 1/3) · Press legs into sand & lock head"],
+    ["6:57 PM", "Wipe salt mist off 1x lens · Stand 2–3 ft NNE (upwind) of tripod to block wind rumble on Rear mic"],
+    ["6:59:00", "Hit Record (volume key) · Optional: nudge SPEED 1/125 → 1/180 at 16:37 right before Finale FAN wave"],
+    ["7:21 PM", "Stop after 17:18 Silver Crowns · Gallery Trim → Save as copy → Share to YouTube (Unlisted) + plug into power bank"]
+  ]
+};
+
+const STORE_KEY = "mb2026_dual_pocket_v1";
+let saved = JSON.parse(localStorage.getItem(STORE_KEY) || '{"mode":"A","post":"13th","red":false,"chk":{"A":{},"B":{}}}');
+if (!saved.chk) saved.chk = { A: {}, B: {} };
+if (!saved.chk.A) saved.chk.A = {};
+if (!saved.chk.B) saved.chk.B = {};
+
+function save() { localStorage.setItem(STORE_KEY, JSON.stringify(saved)); }
+
+function render() {
+  const isA = saved.mode === "A";
+  document.getElementById("m-btn-a").classList.toggle("active", isA);
+  document.getElementById("m-btn-b").classList.toggle("active", !isA);
+  document.getElementById("post-picker").style.display = isA ? "grid" : "none";
+
+  if (isA) {
+    const p = POSTS_A[saved.post] || POSTS_A["13th"];
+    document.querySelectorAll("#post-picker .post-btn").forEach(b => b.classList.toggle("active", b.dataset.post === saved.post));
+    document.getElementById("spot-title").textContent = "1. Beach Control Post (North Side)";
+    document.getElementById("spot-badge").textContent = "0.6x ZERO CLIP";
+    document.getElementById("d-comp").textContent = p.comp;
+    document.getElementById("d-dist").textContent = p.dist;
+    document.getElementById("d-tilt").textContent = p.tilt;
+    document.getElementById("d-hor").textContent = `Horizon ~${p.hor}%`;
+    document.getElementById("d-tri").textContent = "Low Col.";
+    document.getElementById("d-tri-s").textContent = "Inside Tape Line";
+    document.getElementById("vf-cap").textContent = "0.6x (13mm) · 16:9 · EIS OFF · 106° × 74°";
+    document.getElementById("vf-horiz").style.bottom = p.hor + "%";
+    document.getElementById("vf-horiz").querySelector("span").textContent = `HORIZON ~${p.hor}%`;
+    document.getElementById("vf-rh").style.left = p.rhX + "%";
+    document.getElementById("vf-rh").style.bottom = p.rhY + "%";
+    document.getElementById("vf-rh-lbl").style.left = p.rhX + "%";
+    document.getElementById("vf-rh-lbl").style.bottom = p.rhY + "%";
+    document.getElementById("spot-warn").innerHTML = "<b>Beach Control Rules:</b> Stay <b>NORTH</b> (upwind of 7 mph NE smoke). Keep tripod <b>inside crew tape</b>, 30+ ft above rising surf, with center column <b>collapsed</b> (0.6x has no OIS). Step 5 ft away before keying FA radio!";
+
+    document.getElementById("ev-badge").textContent = "9.34–9.82 EV";
+    document.getElementById("p-lens").textContent = "0.6x";
+    document.getElementById("p-lens-s").textContent = "13mm f/1.9 (No OIS)";
+    document.getElementById("p-res").textContent = "UHD 30";
+    document.getElementById("p-res-s").textContent = "or 60 · 16:9";
+    document.getElementById("p-sh").textContent = "1/90";
+    document.getElementById("p-sh-s").textContent = "1/125 @ 60fps";
+    document.getElementById("p-foc-s").textContent = "MANDATORY Lock";
+    document.getElementById("p-mic").textContent = p.mic;
+    document.getElementById("dial-note").innerHTML = "<b>Buds 3 Check:</b> Verify MIC shows <b>Rear</b> (NOT BT/BT Mix) &amp; Buds 3 ANC is <b>OFF</b>. <b>100% Hands-Off Lock:</b> Do NOT use 1/180 on f/1.9 (too dark). <b>1/90 @ 30fps</b> or <b>1/125 @ 60fps</b> holds rich peonies AND prevents finale clipping. If PA music triggers YouTube Content ID inside 380 ft, Unlisted links still play normally (or use YT Studio <i>Erase Song</i> later).";
+  } else {
+    document.getElementById("spot-title").textContent = "1. 16th St Damp Low-Tide Sand";
+    document.getElementById("spot-badge").textContent = "1x BEST QUALITY";
+    document.getElementById("d-comp").textContent = "177° S";
+    document.getElementById("d-dist").textContent = "~1020 ft to 6\"";
+    document.getElementById("d-tilt").textContent = "+18.5°";
+    document.getElementById("d-hor").textContent = "Horizon ~11%";
+    document.getElementById("d-tri").textContent = "4.5–5 ft";
+    document.getElementById("d-tri-s").textContent = "30ft Above Foam";
+    document.getElementById("vf-cap").textContent = "1x (23mm f/1.4) · 16:9 · EIS OFF · 74° × 46°";
+    document.getElementById("vf-horiz").style.bottom = "11%";
+    document.getElementById("vf-horiz").querySelector("span").textContent = "HORIZON ~11%";
+    document.getElementById("vf-rh").style.left = "69%";
+    document.getElementById("vf-rh").style.bottom = "13%";
+    document.getElementById("vf-rh-lbl").style.left = "69%";
+    document.getElementById("vf-rh-lbl").style.bottom = "13%";
+    document.getElementById("spot-warn").innerHTML = "<b>Rising Tide + 4:3 Crop Guard:</b> Tide rises after 6:32 PM — set legs <b>30–40 ft landward</b> of active wash so no sneaker wave sinks the tripod. Tilt <b>+18.5°–19°</b> (horizon bottom 10–12%) so the 6\" +15° North wing never clips!";
+
+    document.getElementById("ev-badge").textContent = "8.94–9.46 EV";
+    document.getElementById("p-lens").textContent = "1x ★";
+    document.getElementById("p-lens-s").textContent = "23mm f/1.4 OIS";
+    document.getElementById("p-res").textContent = "UHD 60";
+    document.getElementById("p-res-s").textContent = "or 30 · 16:9";
+    document.getElementById("p-sh").textContent = "1/125";
+    document.getElementById("p-sh-s").textContent = "1/180 hands-off";
+    document.getElementById("p-foc-s").textContent = "Check Tree Bulbs";
+    document.getElementById("p-mic").textContent = "Rear · -6 dB";
+    document.getElementById("dial-note").innerHTML = "<b>Buds 3 Check:</b> Verify MIC shows <b>Rear</b> (NOT BT/BT Mix) &amp; Buds 3 ANC is <b>OFF</b>. <b>f/1.4 Calibration:</b> <b>4K60 @ 1/125</b> gives silky willow trails (true 180° shutter); gently bump to <b>1/180 at 16:37</b> before Finale FANs. For zero-touch recording, lock <b>1/180</b> from the start. Stand 2–3 ft NNE to shield the Rear mic from wind.";
+  }
+
+  // Render checklist for active mode
+  const list = document.getElementById("checklist");
+  list.innerHTML = "";
+  const items = CHECKS[saved.mode];
+  const cMap = saved.chk[saved.mode];
+  let done = 0;
+  items.forEach(([tm, txt], idx) => {
+    const on = !!cMap[idx];
+    if (on) done++;
+    const lbl = document.createElement("label");
+    lbl.className = "chk-item" + (on ? " done" : "");
+    lbl.innerHTML = `<input type="checkbox" ${on ? "checked" : ""}/><span><span class="t-tag">${tm}</span>${txt}</span>`;
+    lbl.querySelector("input").onchange = (e) => {
+      saved.chk[saved.mode][idx] = e.target.checked;
+      save(); render();
+    };
+    list.appendChild(lbl);
+  });
+  document.getElementById("chk-prog").textContent = `${done}/${items.length}`;
+  document.getElementById("mode-save-note").textContent = `Saved offline · Mode ${saved.mode}`;
+
+  document.body.classList.toggle("night-red", !!saved.red);
+  document.getElementById("btn-red").classList.toggle("red-on", !!saved.red);
+}
+
+document.querySelectorAll(".mode-btn").forEach(b => {
+  b.onclick = () => { saved.mode = b.dataset.mode; save(); render(); };
+});
+document.querySelectorAll("#post-picker .post-btn").forEach(b => {
+  b.onclick = () => { saved.post = b.dataset.post; save(); render(); };
+});
+document.getElementById("btn-red").onclick = () => { saved.red = !saved.red; save(); render(); };
+document.getElementById("btn-reset").onclick = () => { saved.chk[saved.mode] = {}; save(); render(); };
+
+document.getElementById("btn-copy").onclick = () => {
+  let txt = "";
+  if (saved.mode === "A") {
+    const p = POSTS_A[saved.post] || POSTS_A["13th"];
+    txt = `MB FIREWORKS 2026 — S26 ULTRA MODE A (BEACH CONTROL)\nPost: ${p.name} (NORTH side, inside crew tape, 30ft above surf, low tripod column)\nAim: ${p.comp} · Tilt ${p.tilt} UP (Horizon ~${p.hor}%, Roundhouse just right of center)\nMenus: HEVC ON (or H.264) | HDR10+/Log/APV/360 Audio OFF | Auto FPS OFF | EIS OFF | Softening Med | Buds 3 ANC OFF\nPro Video: 0.6x (13mm f/1.9) | UHD 30 @ 1/90 (or UHD 60 @ 1/125) | ISO 50 | FOCUS 1.0 (MANDATORY) | WB 4000K | MIC ${p.mic} (NOT BT)\nRoll 6:59:00 PM -> Stop 7:21 PM -> Gallery Trim -> Save as copy -> YouTube Unlisted.`;
+  } else {
+    txt = `MB FIREWORKS 2026 — S26 ULTRA MODE B (16TH ST DAMP SAND)\nSpot: 16th St Damp Sand (30–40ft above active wash line, past blue lifeguard tower)\nAim: 177° S · Tilt +18.5° UP (Horizon ~11%, Roundhouse lower-right 1/3)\nMenus: HEVC ON (or H.264) | HDR10+/Log/APV/360 Audio OFF | Auto FPS OFF | EIS OFF | Softening Med | Buds 3 ANC OFF\nPro Video: 1x (23mm f/1.4) | UHD 60 @ 1/125 (bump 1/180 @16:37) or 1/180 hands-off | ISO 50 | FOCUS 1.0 | WB 4000K | MIC Rear -6 dB (NOT BT)\nRoll 6:59:00 PM -> Stop 7:21 PM -> Gallery Trim -> Save as copy -> YouTube Unlisted.`;
+  }
+  navigator.clipboard.writeText(txt).then(() => {
+    const b = document.getElementById("btn-copy");
+    b.textContent = "Copied!";
+    setTimeout(() => b.textContent = "Copy", 1800);
+  });
+};
+
+function tickCD() {
+  const target = new Date("2026-12-13T19:00:00-08:00").getTime();
+  const diff = target - Date.now();
+  const el = document.getElementById("cd-clock");
+  const lbl = document.getElementById("cd-lbl");
+  if (diff <= 0) {
+    const elapsed = Math.floor(-diff / 1000);
+    if (elapsed < 1200) {
+      const m = Math.floor(elapsed / 60), s = elapsed % 60;
+      lbl.textContent = "SHOW LIVE — ELAPSED SHOW TIME";
+      el.textContent = `${String(m).padStart(2,"0")}:${String(s).padStart(2,"0")}`;
+    } else {
+      lbl.textContent = "SHOW COMPLETE — READY FOR UPLOAD";
+      el.textContent = "WRAP";
+    }
+    return;
+  }
+  const h = Math.floor(diff / 3600000);
+  const m = Math.floor((diff % 3600000) / 60000);
+  const s = Math.floor((diff % 60000) / 1000);
+  el.textContent = `${String(h).padStart(2,"0")}:${String(m).padStart(2,"0")}:${String(s).padStart(2,"0")}`;
+}
+render();
+tickCD();
+setInterval(tickCD, 1000);
+</script>
+</body>
+</html>
