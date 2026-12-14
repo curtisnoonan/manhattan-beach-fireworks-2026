@@ -233,6 +233,14 @@
   .fm-card h4 { font-size: 11px; text-transform: uppercase; letter-spacing: 0.7px; color: var(--seafoam); margin-bottom: 6px; }
   .fm-chk { display: flex; gap: 8px; align-items: flex-start; padding: 5px 2px; font-size: 12px; cursor: pointer; border-bottom: 1px solid rgba(255,255,255,0.05); }
   .fm-chk input { width: 16px; height: 16px; margin-top: 1px; accent-color: var(--green); }
+  #my-rack-banner {
+    position: fixed; top: 56px; left: 50%; transform: translateX(-50%);
+    z-index: 45; pointer-events: none; display: none;
+    background: linear-gradient(135deg, rgba(251,191,36,0.96), rgba(245,158,11,0.96));
+    color: #090d16; border: 2px solid #fff; border-radius: 99px;
+    padding: 6px 16px; font-size: 12.5px; font-weight: 900; letter-spacing: 0.2px;
+    box-shadow: 0 6px 26px rgba(251,191,36,0.55); white-space: nowrap;
+  }
   #hover-tip {
     position: fixed; z-index: 35; pointer-events: none; display: none;
     background: rgba(5,9,18,0.94); border: 1px solid var(--accent); border-radius: 7px;
@@ -386,12 +394,12 @@
       <label class="toggle-row"><span>Roundhouse Christmas Tree Lights</span><input type="checkbox" id="chk-tree" checked /></label>
     </div>
     <div class="slider-row">
-      <div class="sh"><span>Wind Speed (Live 7pm: 7 mph NE)</span><b id="ws-lbl">7 mph</b></div>
-      <input type="range" id="sl-ws" min="0" max="18" step="1" value="7" />
+      <div class="sh"><span>Wind Speed (Live 7pm: 7 mph NE)</span><b id="ws-lbl">5 mph</b></div>
+      <input type="range" id="sl-ws" min="0" max="18" step="1" value="5" />
     </div>
     <div class="slider-row">
-      <div class="sh"><span>Wind From Direction</span><b id="wd-lbl">NE (45°)</b></div>
-      <input type="range" id="sl-wd" min="0" max="355" step="5" value="45" />
+      <div class="sh"><span>Wind From Direction</span><b id="wd-lbl">N (0°)</b></div>
+      <input type="range" id="sl-wd" min="0" max="355" step="5" value="0" />
     </div>
   </div>
 
@@ -399,8 +407,10 @@
   <div class="lbody" id="lbody-pier" style="display:none;">
     <div class="sec-title">Photo-Verified As-Built Pier Angles</div>
     <div style="display:flex;flex-direction:column;gap:5px;">
+      <button class="btn xs gold" data-piercam="finalewest">🎆 Finale 70/74/71/72/73 → Roundhouse (99755/56)</button>
+      <button class="btn xs gold" data-piercam="buffereast">📸 Open Buffer + Standpipe → East (99757/58)</button>
+      <button class="btn xs gold" data-piercam="61east">📸 6" Twin 61 Crates + A-Frames → East (99753/54)</button>
       <button class="btn xs" data-piercam="73east">📸 Zone 73 Yellow → East (Photo 99578)</button>
-      <button class="btn xs" data-piercam="61east">📸 Zone 60–63 6" A-Frames → East (99576)</button>
       <button class="btn xs" data-piercam="50east">📸 Zone 50–59 Purple + FA Case → East (99569)</button>
       <button class="btn xs" data-piercam="40west">📸 Zone 40–4E Yellow Surf Line → West (99588)</button>
       <button class="btn xs gold" data-piercam="corridor4">🔍 4" Dual-Column 46/44/43 → Roundhouse (99612)</button>
@@ -409,7 +419,10 @@
       <button class="btn xs gold" data-piercam="mod41qa">🔍 Mod 41 Staged Shells QA (99593)</button>
       <button class="btn xs gold" data-piercam="mod40qa">🔍 Mod 40 Cylinders + Pink Bucket (99598)</button>
       <button class="btn xs gold" data-piercam="50loaded">🔍 Loaded 5" Purple Zone → West (99594)</button>
-      <button class="btn xs" data-piercam="30east">📸 Zone 30s / "20" Blue Tape → East (99567)</button>
+      <button class="btn xs gold" data-piercam="30east">📸 3" Racks + Mod 21 Cakes → East (99751/99752)</button>
+      <button class="btn xs gold" data-piercam="4awest">📸 4A + Pier West → Roundhouse (99750)</button>
+      <button class="btn xs gold" data-piercam="cakesfront">🎂 Mod 21 Cakes Close-Up 21-7/3/1/4/5 (99741–43)</button>
+      <button class="btn xs gold" data-piercam="cakesside">🔍 Mod 21 Sandbag Box &amp; 21-0/2/6/8/9 (99736–40)</button>
       <button class="btn xs primary" data-piercam="overview">🗺 Back to Full Beach Scout Map</button>
     </div>
     <div style="margin-top:4px;">
@@ -421,9 +434,11 @@
     </div>
     <div style="font-size:11px;color:var(--muted);line-height:1.45;margin-top:4px;background:rgba(0,0,0,0.3);padding:8px;border-radius:7px;">
       <b style="color:var(--seafoam)">As-Built Verified Details:</b><br>
+      • <b>Mod 21 Cakes (21-0..21-9)</b> blue-foil flared fan trapezoids, straight 100s squares (21-0/4), 2x4-cleated 21-1 base, wooden wire boards, yellow leads &amp; sandbagged box (99736–99743).<br>
       • <b>40–4E</b> yellow 4" racks abreast of surf line, chalk 42/43/4C/4D, 4-port PD boxes, 1.3G cartons, 3 silver fire extinguishers + purple bucket.<br>
       • <b>50–59</b> purple-painted racks + black rolling FA road case.<br>
-      • <b>60–63</b> heavy natural crates + ±15° triangular A-frame trestles.<br>
+      • <b>60–63</b> twin side-by-side 2×4 vertical 61 crates + sandbagged center box, ±15° A-frames (60/63) &amp; seam crate 62 (99753/54).<br>
+      • <b>70–74 Finale</b> blue 2.5" chalk 70 (red+white QM) &amp; long 14-chain chalk 74 (red QM), mid green 71/72, center yellow 73 uprights &amp; standpipes (99755–58).<br>
       • <b>70/74</b> blue-framed 2.5" FANs · <b>71/72</b> 5-row dark green trough FANs · <b>73</b> yellow upright racks.<br>
       • <b>Click any rack</b> to inspect its live cues &amp; test-fire.
     </div>
@@ -446,6 +461,7 @@
       <span class="chip" data-zf="6">6"</span>
       <span class="chip" data-zf="Cakes">Cakes</span>
       <span class="chip" data-zf="Finale">Finale FAN</span>
+      <span class="chip" data-zf="MY4648" style="border-color:var(--gold);color:var(--gold);">⭐ My 46 &amp; 48 (32)</span>
     </div>
     <div class="cue-list" id="cue-list"></div>
   </div>
@@ -514,16 +530,16 @@
     </div>
     <div class="fm-grid">
       <div class="fm-card">
-        <h4>Mode A ★ Beach Control (0.6x · 13th St / Gate)</h4>
-        • <b>Post:</b> NORTH side, inside crew tape, 30+ ft above rising surf, collapsed center column<br>
-        • <b>Aim:</b> 217° SW (13th) / 236° SW (Gate) · Tilt <b>+25° UP</b> (Horizon ~19%)<br>
-        • <b>Dials:</b> <b>0.6x</b> (f/1.9) · UHD 30 @ <b>1/90</b> (or 60 @ <b>1/125</b>) · ISO <b>50</b> · FOCUS <b>1.0 ∞ (MANDATORY)</b> · MIC <b>Rear -8 to -10 dB</b>
+        <h4>Mode A ★ Beach Control (0.6x UW · 13th St / Gate)</h4>
+        • <b>Post:</b> NORTH side (upwind of N ~5 mph wind), inside crew tape, 30+ ft above rising surf, collapsed center column<br>
+        • <b>Aim:</b> 217° SW (13th) / 236° SW (Gate) · Tilt <b>+29° UP</b> (retreat ~90ft landward / Pier Gate if clear)<br>
+        • <b>Dials:</b> <b>UW (0.6x, f/1.9)</b> · <b>UHD 60 @ 1/125</b> · ISO <b>50</b> · FOCUS <b>1.0 ∞ (Red peaking)</b> · MIC <b>Rear -12 dB</b>
       </div>
       <div class="fm-card">
-        <h4>Mode B · 16th St Sand (1x) + Buds 3 Lock</h4>
-        • <b>Spot:</b> 16th St Damp Sand (30–40 ft above wash) · 177° S · Tilt <b>+18.5° UP</b> (Horizon ~11%)<br>
-        • <b>Dials:</b> <b>1x</b> (f/1.4) · UHD 60 @ <b>1/125</b> (bump 1/180 @16:37) · ISO <b>50</b> · WB <b>4000K</b> · MIC <b>Rear -6 dB</b><br>
-        • <b>Menus &amp; Buds 3:</b> <b>HEVC SDR</b> (or H.264) · HDR10+/Log/APV/EIS/<b>360 Audio OFF</b> · Video Softening <b>Med</b> · <b>Buds 3 ANC OFF (NOT BT mic)</b>
+        <h4>Mode B · 16th St Sand (1x W) + Fail-Safe Locks</h4>
+        • <b>Spot:</b> 16th St Damp Sand (30–40 ft above wash) · 177° S · Tilt <b>+21° UP</b> (or switch to <b>UW +25°</b> for 27% top margin)<br>
+        • <b>Dials:</b> <b>W (1x, f/1.4)</b> · <b>UHD 60 @ FIXED 1/250</b> (hands-off — no mid-show touch!) · ISO <b>50</b> · MIC <b>Rear -6 dB</b><br>
+        • <b>Critical Traps Patched:</b> <b>High Bitrate OFF</b> (~11 GB vs 25 GB) · <b>Buds 3 removed &amp; cased</b> · <b>Volume keys → System volume</b> (tap on-screen REC) · <b>Airplane Mode or DND (No Repeat Callers)</b> · Lock <b>4000K manual</b> · Home Wi-Fi upload &amp; Studio trim (NO Gallery copy!)
       </div>
     </div>
     <div class="fm-card">
@@ -533,6 +549,7 @@
   </div>
 </div>
 
+<div id="my-rack-banner"></div>
 <div id="hover-tip"></div>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
@@ -1047,7 +1064,7 @@
           const isCyl = dsc.includes('cyl') || isScreamer;
           const isComet = dsc.includes('comet') || dsc.includes('pressed');
           const isCone = dsc.includes('crossette') || dsc.includes('spider') || dsc.includes('spike') || dsc.includes('red mine');
-          const isUnbagged = (dsc.includes('report') && !isScreamer) || dsc.includes('crossing circle');
+          const isUnbagged = (dsc.includes('report') && !isScreamer) || dsc.includes('crossing circle') || dsc.includes('scattering');
           if (isPeanut) {
             const lo = new THREE.Mesh(new THREE.SphereGeometry(tubeR * 0.9, 10, 8), matKraft);
             lo.position.y = tubeR * 0.48;
@@ -1138,13 +1155,17 @@
     };
   }
 
-  function buildFanRack({ modId, x, z, chainCount, caliber, paintHex, zoneName, activeChains = [] }) {
+  function buildFanRack({ modId, x, z, chainCount, caliber, paintHex, zoneName, activeChains = [], whiteQm = false, upright = false, chalkLabel = '' }) {
     const g = new THREE.Group();
     g.position.set(x, 22, z);
-    const lenX = chainCount * 1.45 + 1.2;
-    const widZ = 6.2;
-    const tubeH = 1.5 + caliber * 0.26;
+    const stepX = upright ? 1.15 : 1.48;
+    const lenX = chainCount * stepX + 1.2;
+    const widZ = upright ? 3.8 : 6.0;
+    const tubeH = upright ? (1.9 + caliber * 0.28) : (1.5 + caliber * 0.26);
     const paintMat = new THREE.MeshStandardMaterial({ color: paintHex, roughness: 0.78 });
+    const qmRedMat = new THREE.LineBasicMaterial({ color: 0xef4444 });
+    const qmWhtMat = new THREE.LineBasicMaterial({ color: 0xf1f5f9 });
+
     const frame = new THREE.Mesh(new THREE.BoxGeometry(lenX, tubeH * 0.65, widZ), paintMat);
     frame.position.y = tubeH * 0.35;
     const cap1 = new THREE.Mesh(new THREE.BoxGeometry(0.28, tubeH * 0.85, widZ + 0.3), matWood);
@@ -1152,31 +1173,52 @@
     const cap2 = cap1.clone(); cap2.position.x = lenX / 2;
     g.add(frame, cap1, cap2);
 
+    // Chalk label on east-facing end-board (matches chalk "70" and "74" in Photos 99755/99756!)
+    if (chalkLabel) {
+      const c = document.createElement('canvas'); c.width = 128; c.height = 64;
+      const ctx = c.getContext('2d');
+      ctx.fillStyle = '#a0784e'; ctx.fillRect(0, 0, 128, 64);
+      ctx.fillStyle = '#f8fafc'; ctx.font = 'bold 42px sans-serif'; ctx.textAlign = 'center';
+      ctx.fillText(chalkLabel, 64, 46);
+      const cTex = new THREE.CanvasTexture(c);
+      const lbl = new THREE.Mesh(new THREE.PlaneGeometry(2.6, 1.2), new THREE.MeshBasicMaterial({ map: cTex }));
+      lbl.rotation.y = -Math.PI / 2;
+      lbl.position.set(-lenX / 2 - 0.16, tubeH * 0.45, 0);
+      g.add(lbl);
+    }
+
     const tubeGeo = new THREE.CylinderGeometry(caliber * 0.055, caliber * 0.055, tubeH, 6);
+    const perRow = upright ? 6 : 10;
     for (let ch = 0; ch < chainCount; ch++) {
-      const tx = -((chainCount - 1) * 1.45) / 2 + ch * 1.45;
+      const tx = -((chainCount - 1) * stepX) / 2 + ch * stepX;
       const fanTubes = [];
-      for (let i = 0; i < 10; i++) {
-        const u = (i / 9) * 2 - 1;
-        const deg = u * 22;
-        const tz = u * 2.4;
+      const qmPts = [];
+      for (let i = 0; i < perRow; i++) {
+        const u = (i / (perRow - 1)) * 2 - 1;
+        const deg = upright ? 0 : (u * 22);
+        const tz = u * (upright ? 1.45 : 2.35);
         const tm = new THREE.Mesh(tubeGeo, matHDPE);
         tm.position.set(tx, tubeH * 0.55, tz);
         tm.rotation.x = THREE.MathUtils.degToRad(deg);
         g.add(tm);
         fanTubes.push({ tx, tz, deg });
+        const topY = tubeH * 1.05 + (i % 2 === 0 ? 0.18 : 0.06);
+        qmPts.push(new THREE.Vector3(tx + (i % 2 === 0 ? 0.12 : -0.12), topY, tz));
       }
+      // Red (and optional white, like rack 70!) quickmatch chain laced across top of tubes
+      g.add(new THREE.Line(new THREE.BufferGeometry().setFromPoints(qmPts), (whiteQm && ch % 2 === 1) ? qmWhtMat : qmRedMat));
+
       const addr = activeChains[ch];
       if (addr) {
         tubeRegistry[addr] = {
           addr, rackModId: modId, isFan: true,
           getWorldPos: (k = 4) => {
-            const ft = fanTubes[k % 10];
+            const ft = fanTubes[k % fanTubes.length];
             g.updateMatrixWorld(true);
             return new THREE.Vector3(ft.tx, tubeH + 0.2, ft.tz).applyMatrix4(g.matrixWorld);
           },
           getDir: (k = 4) => {
-            const ft = fanTubes[k % 10];
+            const ft = fanTubes[k % fanTubes.length];
             const rad = THREE.MathUtils.degToRad(ft.deg);
             return new THREE.Vector3(0, Math.cos(rad), Math.sin(rad)).normalize();
           }
@@ -1190,41 +1232,233 @@
     const hl = new THREE.Mesh(new THREE.BoxGeometry(lenX + 0.6, tubeH + 0.6, widZ + 0.6), new THREE.MeshBasicMaterial({ color: 0x38bdf8, wireframe: true }));
     hl.position.y = tubeH / 2; hl.visible = false; g.add(hl);
     racksGroup.add(g);
-    moduleRegistry[modId] = { id: modId, zone: zoneName, caliber: caliber + '" FAN (10/chain)', angle: 'FAN ±22°', group: g, hl, cues: cuesByMod[modId] || [], color: paintHex };
+    if (!moduleRegistry[modId]) {
+      moduleRegistry[modId] = { id: modId, zone: zoneName, caliber: caliber + (upright ? '" Upright Finale' : '" FAN (10/chain)'), angle: upright ? '0° Vertical' : 'FAN ±22°', group: g, hl, cues: cuesByMod[modId] || [], color: paintHex };
+    }
   }
 
-  // Build Front Cakes (21-0 .. 21-9) at x=240..275
+  // Build Photo-Verified As-Built Mod 21 Cakes Cluster (Photos 99736–99743, x=240..283)
   (() => {
     const modId = '21';
     const g = new THREE.Group();
-    const foilMat = new THREE.MeshStandardMaterial({ color: 0xd4d4d8, roughness: 0.4, metalness: 0.35 });
-    for (let i = 0; i < 10; i++) {
-      const bx = 240 + Math.floor(i / 2) * 7.5;
-      const bz = (i % 2 === 0 ? -4.2 : 4.2);
-      const box = new THREE.Mesh(new THREE.BoxGeometry(2.2, 1.4, 2.2), matBox13G);
-      box.position.set(bx, 22.7, bz);
-      const foil = new THREE.Mesh(new THREE.BoxGeometry(2.1, 0.1, 2.1), foilMat);
-      foil.position.set(bx, 23.45, bz);
-      g.add(box, foil);
-      tubeRegistry[`21-${i}`] = {
-        addr: `21-${i}`, rackModId: modId, isCake: true,
-        getWorldPos: () => new THREE.Vector3(bx, 23.6, bz),
+    const deckY = 22.0;
+
+    // Shared photo-matched materials: kraft paper sides, metallic sky-blue foil top, yellow warning label, wire boards, sandbagged Mod 21 box
+    const kraftMat = new THREE.MeshStandardMaterial({ color: 0xd9c79e, roughness: 0.88, metalness: 0.02 });
+    const blueFoilMat = new THREE.MeshStandardMaterial({ color: 0x6ba7e6, roughness: 0.24, metalness: 0.62 });
+    const cordMat = new THREE.MeshBasicMaterial({ color: 0x1f2937 });
+    const redCapMat = new THREE.MeshStandardMaterial({ color: 0xdc2626, roughness: 0.45 });
+    const blueTapeMat = new THREE.MeshStandardMaterial({ color: 0x2563eb, roughness: 0.55 });
+    const yellowWireMat = new THREE.LineBasicMaterial({ color: 0xfacc15 });
+    const woodBoardMat = new THREE.MeshStandardMaterial({ color: 0xa67443, roughness: 0.9 });
+    const cleatMat = new THREE.MeshStandardMaterial({ color: 0xb9854f, roughness: 0.88 });
+    const sandbagMat = new THREE.MeshStandardMaterial({ color: 0x4b5346, roughness: 0.92 });
+    const ironMat = new THREE.MeshStandardMaterial({ color: 0x475569, roughness: 0.72, metalness: 0.55 });
+    const trunkMat = new THREE.MeshStandardMaterial({ color: 0x111827, roughness: 0.65 });
+
+    // Helper: create flared trapezoidal fan cake geometry (wider foil top, tapered kraft walls, matches 99742/99743!)
+    function makeTrapezoidGeo(bw, bd, tw, td, h) {
+      const geo = new THREE.BufferGeometry();
+      const hw0 = bw / 2, hd0 = bd / 2, hw1 = tw / 2, hd1 = td / 2;
+      const v = [
+        -hw0, 0, -hd0,   hw0, 0, -hd0,   hw0, 0,  hd0,  -hw0, 0,  hd0, // bottom 0..3
+        -hw1, h, -hd1,   hw1, h, -hd1,   hw1, h,  hd1,  -hw1, h,  hd1  // top 4..7
+      ];
+      const idx = [
+        0,2,1, 0,3,2, // bottom
+        4,5,6, 4,6,7, // top
+        0,1,5, 0,5,4, // -z
+        1,2,6, 1,6,5, // +x
+        2,3,7, 2,7,6, // +z
+        3,0,4, 3,4,7  // -x
+      ];
+      geo.setAttribute('position', new THREE.Float32BufferAttribute(v, 3));
+      geo.setIndex(idx);
+      geo.computeVertexNormals();
+      return geo;
+    }
+
+    // Helper: generate crisp white FA cake label + yellow warning sticker texture
+    function makeCakeLabelTex(addr, sub) {
+      const c = document.createElement('canvas'); c.width = 160; c.height = 110;
+      const ctx = c.getContext('2d');
+      ctx.fillStyle = '#f8fafc'; ctx.fillRect(0, 0, 160, 82);
+      ctx.strokeStyle = '#94a3b8'; ctx.lineWidth = 3; ctx.strokeRect(2, 2, 156, 78);
+      ctx.fillStyle = '#0f172a'; ctx.font = 'bold 34px monospace'; ctx.textAlign = 'center';
+      ctx.fillText(addr, 80, 42);
+      ctx.fillStyle = '#334155'; ctx.font = 'bold 16px sans-serif';
+      ctx.fillText(sub, 80, 68);
+      ctx.fillStyle = '#facc15'; ctx.fillRect(0, 86, 160, 24);
+      ctx.fillStyle = '#111827'; ctx.font = 'bold 13px sans-serif';
+      ctx.fillText('1.3G PRO CAKE', 80, 103);
+      const t = new THREE.CanvasTexture(c); t.needsUpdate = true;
+      return t;
+    }
+
+    // Exact 10 photographed cakes (21-0 .. 21-9) aligned to wide pier shots (99751/99752 + 99736–99743):
+    // Seated on the NORTH-CENTER half (z = -1.4 to +10.0) over dry sand (x = 218..256), leaving the South lane open for crew/truck!
+    const CAKE_SPECS = [
+      { addr: '21-7', x: 256.0, z:  3.6,  bw: 2.5, bd: 2.7, tw: 3.3, td: 3.5, h: 1.05, type: 'fan',      sub: '600s WHISTLE FAN',  pattern: 'whistle_salute_fan' },
+      { addr: '21-3', x: 247.0, z:  3.6,  bw: 2.8, bd: 2.2, tw: 3.7, td: 3.1, h: 1.15, type: 'fan',      sub: '300s R/W CHRYS FAN',pattern: 'rw_chrys_fan' },
+      { addr: '21-1', x: 247.5, z: -1.4,  bw: 1.35,bd: 1.35,tw: 1.35,td: 1.35,h: 1.15, type: 'cleated',  sub: '25s GRN CROSSETTE', pattern: 'green_crossette' },
+      { addr: '21-4', x: 247.0, z:  7.8,  bw: 2.4, bd: 2.4, tw: 2.4, td: 2.4, h: 1.20, type: 'straight', sub: '100s BROCADE HT',   pattern: 'brocade_horsetail' },
+      { addr: '21-0', x: 244.5, z: 10.2,  bw: 2.2, bd: 2.2, tw: 2.2, td: 2.2, h: 1.20, type: 'straight', sub: '100s RED WILLOW',   pattern: 'red_willow' },
+      { addr: '21-5', x: 238.5, z:  3.6,  bw: 2.4, bd: 2.6, tw: 3.2, td: 3.4, h: 1.05, type: 'fan',      sub: '600s BROC BLUE FAN',pattern: 'brocade_blue_fan' },
+      { addr: '21-2', x: 232.0, z:  8.4,  bw: 2.7, bd: 2.5, tw: 3.3, td: 3.1, h: 1.10, type: 'fan',      sub: '300s DOUBLE Z',     pattern: 'double_z_cross' },
+      { addr: '21-6', x: 229.0, z:  2.4,  bw: 2.3, bd: 2.6, tw: 3.1, td: 3.3, h: 1.05, type: 'fan',      sub: '600s PURP BROC FAN',pattern: 'purple_broc_fan' },
+      { addr: '21-8', x: 223.5, z:  8.4,  bw: 2.4, bd: 2.6, tw: 3.2, td: 3.4, h: 1.05, type: 'fan',      sub: '600s ASSORT FAN',   pattern: 'assorted_fan' },
+      { addr: '21-9', x: 219.5, z:  2.4,  bw: 2.4, bd: 2.5, tw: 3.1, td: 3.2, h: 1.10, type: 'fan',      sub: '300s FLY DRAGON H', pattern: 'flying_dragon' }
+    ];
+
+    // Sandbagged Firing Module 21 hub sitting right between 21-5, 21-2, and 21-6 (Photos 99742, 99740, 99738, 99737)
+    const boxPos = new THREE.Vector3(233.2, deckY, 5.2);
+    const modBox = new THREE.Mesh(new THREE.BoxGeometry(2.6, 0.95, 1.45), sandbagMat);
+    modBox.position.set(boxPos.x, deckY + 0.48, boxPos.z);
+    modBox.rotation.y = -0.22;
+    const bagTop = new THREE.Mesh(new THREE.CylinderGeometry(0.68, 0.75, 2.55, 12), sandbagMat);
+    bagTop.rotation.z = Math.PI / 2; bagTop.rotation.y = -0.22;
+    bagTop.position.set(boxPos.x, deckY + 0.85, boxPos.z);
+    g.add(modBox, bagTop);
+
+    // Cast-iron circular pier drain covers (visible in 99738–99741)
+    for (const [dx, dz] of [[239.0, -0.6], [239.0, 9.4], [225.0, -0.8]]) {
+      const drain = new THREE.Mesh(new THREE.CylinderGeometry(0.85, 0.85, 0.05, 18), ironMat);
+      drain.position.set(dx, deckY + 0.03, dz);
+      g.add(drain);
+    }
+
+    // Black trunk firing cable curving from Mod 21 back west toward 3" green racks (99741, 99738, 99751)
+    const trunkPts = [
+      new THREE.Vector3(233.2, deckY + 0.08,  4.8),
+      new THREE.Vector3(237.5, deckY + 0.08,  1.2),
+      new THREE.Vector3(240.0, deckY + 0.08, -2.0),
+      new THREE.Vector3(252.0, deckY + 0.08, -2.8),
+      new THREE.Vector3(276.0, deckY + 0.08, -1.6),
+      new THREE.Vector3(308.0, deckY + 0.08,  0.4)
+    ];
+    const trunkGeo = new THREE.TubeGeometry(new THREE.CatmullRomCurve3(trunkPts), 28, 0.075, 6, false);
+    g.add(new THREE.Mesh(trunkGeo, trunkMat));
+
+    // Wooden wire-cover weight boards laying over the yellow e-match leads (99737–99743)
+    const BOARDS = [
+      [251.5,  3.2, 3.2, 0.9, -0.12],
+      [247.0,  0.9, 3.1, 0.85, 1.48],
+      [246.5,  5.9, 3.2, 0.85, 1.50],
+      [242.0,  9.2, 3.0, 0.85, 1.42],
+      [240.5,  6.4, 3.1, 0.85, -0.65],
+      [235.5,  6.9, 3.0, 0.85,  0.45],
+      [231.0,  5.6, 3.0, 0.85, -1.15],
+      [226.0,  5.4, 3.0, 0.85, -0.35]
+    ];
+    for (const [bx, bz, bl, bw, rot] of BOARDS) {
+      const brd = new THREE.Mesh(new THREE.BoxGeometry(bl, 0.08, bw), woodBoardMat);
+      brd.position.set(bx, deckY + 0.05, bz);
+      brd.rotation.y = rot;
+      g.add(brd);
+    }
+
+    const cueByAddr = {};
+    (cuesByMod[modId] || []).forEach(c => { cueByAddr[c.addr] = c; });
+
+    for (const spec of CAKE_SPECS) {
+      const cg = new THREE.Group();
+      cg.position.set(spec.x, deckY, spec.z);
+
+      // Plywood stabilizer sheet + two 2x4 blocking cleats specifically on 21-1 (Photos 99741 & 99743)
+      let yBase = 0;
+      if (spec.type === 'cleated') {
+        const ply = new THREE.Mesh(new THREE.BoxGeometry(2.8, 0.09, 2.3), woodBoardMat);
+        ply.position.set(0, 0.045, 0); cg.add(ply);
+        for (const s of [-1, 1]) {
+          const cl = new THREE.Mesh(new THREE.BoxGeometry(1.45, 0.28, 0.32), cleatMat);
+          cl.position.set(0, 0.22, s * (spec.bd / 2 + 0.17)); cg.add(cl);
+        }
+        yBase = 0.09;
+      }
+
+      // Main kraft body (trapezoidal flared fan OR straight vertical square)
+      const bodyGeo = (spec.type === 'fan')
+        ? makeTrapezoidGeo(spec.bw, spec.bd, spec.tw, spec.td, spec.h)
+        : new THREE.BoxGeometry(spec.bw, spec.h, spec.bd);
+      const bodyMesh = new THREE.Mesh(bodyGeo, kraftMat);
+      bodyMesh.position.y = yBase + (spec.type === 'fan' ? 0 : spec.h / 2);
+      cg.add(bodyMesh);
+
+      // Black wrap string around kraft midpoint
+      const midW = (spec.bw + spec.tw) * 0.505, midD = (spec.bd + spec.td) * 0.505;
+      const cord = new THREE.Mesh(new THREE.BoxGeometry(midW, 0.04, midD), cordMat);
+      cord.position.y = yBase + spec.h * 0.52;
+      cg.add(cord);
+
+      // Gleaming metallic sky-blue foil top wrap
+      const foilTop = new THREE.Mesh(new THREE.BoxGeometry(spec.tw + 0.04, 0.07, spec.td + 0.04), blueFoilMat);
+      foilTop.position.y = yBase + spec.h + 0.03;
+      cg.add(foilTop);
+
+      // Crisp printed FA label + yellow warning sticker on top
+      const lblMat = new THREE.MeshBasicMaterial({ map: makeCakeLabelTex(spec.addr, spec.sub) });
+      const lblMesh = new THREE.Mesh(new THREE.PlaneGeometry(Math.min(1.15, spec.tw * 0.45), Math.min(0.8, spec.td * 0.35)), lblMat);
+      lblMesh.rotation.x = -Math.PI / 2;
+      lblMesh.position.set(0.22, yBase + spec.h + 0.075, 0.12);
+      cg.add(lblMesh);
+
+      // Red igniter shroud + blue painter's tape strain relief
+      const matchTube = new THREE.Mesh(new THREE.CylinderGeometry(0.05, 0.05, 0.55, 6), redCapMat);
+      matchTube.rotation.z = Math.PI / 2;
+      matchTube.position.set(-0.35, yBase + spec.h + 0.09, -spec.td * 0.34);
+      const tape = new THREE.Mesh(new THREE.BoxGeometry(0.28, 0.04, 0.22), blueTapeMat);
+      tape.position.set(-0.12, yBase + spec.h + 0.085, -spec.td * 0.34);
+      cg.add(matchTube, tape);
+
+      // Yellow e-match wire routed from this cake back to the sandbagged Mod 21 firing box
+      const wStart = new THREE.Vector3(spec.x - 0.5, deckY + yBase + spec.h + 0.06, spec.z - spec.td * 0.34);
+      const wMid1  = new THREE.Vector3(spec.x + (boxPos.x - spec.x) * 0.35, deckY + 0.09, spec.z + (boxPos.z - spec.z) * 0.45);
+      const wEnd   = new THREE.Vector3(boxPos.x, deckY + 0.22, boxPos.z);
+      const wGeo   = new THREE.BufferGeometry().setFromPoints([wStart, new THREE.Vector3(wStart.x, deckY + 0.08, wStart.z), wMid1, wEnd]);
+      g.add(new THREE.Line(wGeo, yellowWireMat));
+
+      g.add(cg);
+
+      tubeRegistry[spec.addr] = {
+        addr: spec.addr, rackModId: modId, isCake: true, pattern: spec.pattern,
+        getWorldPos: (latOff = 0) => new THREE.Vector3(spec.x, deckY + yBase + spec.h + 0.15, spec.z + latOff),
         getDir: () => new THREE.Vector3(0, 1, 0)
       };
-      const hit = new THREE.Mesh(new THREE.BoxGeometry(3.2, 2.5, 3.2), new THREE.MeshBasicMaterial({ visible: false }));
-      hit.position.set(bx, 23.2, bz); hit.userData = { modId }; g.add(hit); rackClickables.push(hit);
+
+      const hit = new THREE.Mesh(new THREE.BoxGeometry(spec.tw + 0.6, spec.h + 1.2, spec.td + 0.6), new THREE.MeshBasicMaterial({ visible: false }));
+      hit.position.set(spec.x, deckY + spec.h * 0.6, spec.z);
+      hit.userData = { modId, cakeAddr: spec.addr, cakeDesc: cueByAddr[spec.addr] ? cueByAddr[spec.addr].desc : spec.sub };
+      g.add(hit);
+      rackClickables.push(hit);
     }
-    const hl = new THREE.Mesh(new THREE.BoxGeometry(36, 3, 12), new THREE.MeshBasicMaterial({ color: 0x38bdf8, wireframe: true }));
-    hl.position.set(255, 23.5, 0); hl.visible = false; g.add(hl);
+
+    const hl = new THREE.Mesh(new THREE.BoxGeometry(42, 2.8, 15.5), new THREE.MeshBasicMaterial({ color: 0x38bdf8, wireframe: true }));
+    hl.position.set(238, deckY + 1.4, 4.4); hl.visible = false; g.add(hl);
     racksGroup.add(g);
-    moduleRegistry[modId] = { id: modId, zone: 'Front Multi-Shot Cakes', caliber: '0.5"–1.25"', angle: '0° / Z-Fan', group: g, hl, cues: cuesByMod[modId] || [], color: 0x16a34a };
+    moduleRegistry[modId] = { id: modId, zone: 'Mod 21 Cakes (As-Built 99736–99743)', caliber: '0.5"–1.25" (10 Cakes)', angle: 'Vertical / Z / Wide Fan', group: g, hl, cues: cuesByMod[modId] || [], color: 0x38bdf8 };
   })();
 
-  // 3" Dark Green Zone + Blue Painter's Tape (x=300..330)
-  buildRack({ modId: '3L', x: 315, z: -7.5, cols: 3, rows: 5, angleDeg: -15, caliber: 3, paintHex: 0x2a5442, zoneName: '3" Left (Board)', blueTape: true });
-  buildRack({ modId: '20', x: 312, z: 0.0, cols: 4, rows: 4, angleDeg: 0, caliber: 3, paintHex: 0x2a5442, zoneName: '3" Center "20" (Photo 99567)', blueTape: true });
-  buildRack({ modId: '3C', x: 306, z: 7.5, cols: 4, rows: 4, angleDeg: 15, caliber: 3, paintHex: 0x2a5442, zoneName: '3" Right Wing (+15°)', blueTape: true });
-  buildRack({ modId: '3D', x: 326, z: 7.5, cols: 4, rows: 4, angleDeg: 15, caliber: 3, paintHex: 0x2a5442, zoneName: '3" Right Wing (+15°)', blueTape: true });
+  // 3" Dark Green Zone + Blue Painter's Tape (Photo-Verified 99751/99752/99747/99748: North half, South lane open!)
+  buildRack({ modId: '3D', x: 280, z: 7.0, cols: 4, rows: 4, angleDeg: 15, caliber: 3, paintHex: 0x2a5442, zoneName: '3" Right Wing (+15°)' , blueTape: true });
+  buildRack({ modId: '20', x: 296, z: 7.0, cols: 4, rows: 4, angleDeg: 0,  caliber: 3, paintHex: 0x2a5442, zoneName: '3" Center "20" (Photos 99567/99751)', blueTape: true });
+  buildRack({ modId: '3C', x: 308, z: 2.2, cols: 4, rows: 4, angleDeg: 15, caliber: 3, paintHex: 0x2a5442, zoneName: '3" Inner Rack (Photos 99748/99751)', blueTape: true });
+  buildRack({ modId: '3L', x: 325, z: 4.5, cols: 3, rows: 5, angleDeg: -15,caliber: 3, paintHex: 0x2a5442, zoneName: '3" West Rack (Photo 99748)', blueTape: true });
+
+  // As-built pier bay landmarks (Photos 99750/99751/99747): twin beige trash enclosures + terracotta benches
+  const binMat = new THREE.MeshStandardMaterial({ color: 0xe7dfc8, roughness: 0.78 });
+  const zoneBenchMat = new THREE.MeshStandardMaterial({ color: 0xd9835b, roughness: 0.85 });
+  for (const [bx, bz] of [[289, 10.6], [294, 10.6], [340, -10.6], [345, -10.6]]) {
+    const bin = new THREE.Mesh(new THREE.BoxGeometry(2.6, 4.1, 2.2), binMat);
+    bin.position.set(bx, 24.05, bz);
+    racksGroup.add(bin);
+  }
+  for (const [bx, bz] of [[304, 10.6], [357, -10.6]]) {
+    const bSeat = new THREE.Mesh(new THREE.BoxGeometry(6.2, 2.2, 2.4), zoneBenchMat);
+    bSeat.position.set(bx, 23.1, bz);
+    const bBack = new THREE.Mesh(new THREE.BoxGeometry(6.2, 1.8, 0.5), zoneBenchMat);
+    bBack.position.set(bx, 24.6, bz + (bz > 0 ? 0.95 : -0.95));
+    racksGroup.add(bSeat, bBack);
+  }
 
   // 4" Yellow Zone — EXACT Photo-Verified 2-Column Linear Pier Layout (99600-99612!):
   // West Angled Wings (-15° South 40-43 & +15° North 4B-4E) sit WEST of vertical 44-4A, keeping a wide center walkway
@@ -1243,7 +1477,13 @@
   buildRack({ modId: '45', x: 422, z: 4.6,  cols: 4, rows: 4, angleDeg: 0, caliber: 4, paintHex: 0xdcc54a, zoneName: '4" Center Vertical (Chalk 45)' });
   buildRack({ modId: '46', x: 398, z: -4.6, cols: 4, rows: 4, angleDeg: 0, caliber: 4, paintHex: 0xdcc54a, zoneName: '4" Center Vertical (Chalk 46)' });
   buildRack({ modId: '47', x: 398, z: 4.6,  cols: 4, rows: 4, angleDeg: 0, caliber: 4, paintHex: 0xdcc54a, zoneName: '4" Center Vertical (Chalk 47 · Peanuts)' });
-  buildRack({ modId: '48', x: 374, z: -4.6, cols: 4, rows: 4, angleDeg: 0, caliber: 4, paintHex: 0xdcc54a, zoneName: '4" Center Vertical (48)' });
+  buildRack({ modId: '48', x: 374, z: -4.6, cols: 4, rows: 4, angleDeg: 0, caliber: 4, paintHex: 0xdcc54a, zoneName: '4" Center Vertical (Chalk 48 · My Rack)' });
+  // Glowing gold 3D beacons above My Racks 46 & 48 (Photos 99724/99727/99733)
+  [['MY RACK 46 (16)', 398, -4.6], ['MY RACK 48 (16)', 374, -4.6]].forEach(([lbl, rx, rz]) => {
+    const sp = makeTextSprite(lbl, '#fbbf24', 240, 58, [18, 4.4, 1]);
+    sp.position.set(rx, 31.5, rz);
+    racksGroup.add(sp);
+  });
   buildRack({ modId: '49', x: 374, z: 4.6,  cols: 4, rows: 4, angleDeg: 0, caliber: 4, paintHex: 0xdcc54a, zoneName: '4" Center Vertical (49 · Screamers)' });
   buildRack({ modId: '4A', x: 350, z: -4.6, cols: 4, rows: 4, angleDeg: 0, caliber: 4, paintHex: 0xdcc54a, zoneName: '4" Center Vertical (4A · Finale Mines)' });
 
@@ -1298,18 +1538,103 @@
   roadCase.position.set(512, 23.8, 10.2);
   racksGroup.add(roadCase);
 
-  // 6" Heavy Wood Crates + ±15° Triangular A-Frame Trestles (x=645..705, photo-verified 99576!)
-  buildRack({ modId: '60', x: 678, z: -8.2, cols: 2, rows: 6, angleDeg: -15, caliber: 6, paintHex: 0xa4784a, zoneName: '6" Left A-Frame (-15°)', isAFrame: true });
-  buildRack({ modId: '61', x: 688, z: 0.0, cols: 4, rows: 4, angleDeg: 0, caliber: 6, paintHex: 0xa4784a, zoneName: '6" Center Heavy Crate (61)' });
-  buildRack({ modId: '62', x: 656, z: 0.0, cols: 2, rows: 4, angleDeg: 0, caliber: 6, paintHex: 0xa4784a, zoneName: '6" Center Seam Crate (62)' });
-  buildRack({ modId: '63', x: 678, z: 8.2, cols: 2, rows: 6, angleDeg: 15, caliber: 6, paintHex: 0xa4784a, zoneName: '6" Right A-Frame (+15°)', isAFrame: true });
+  // 6" Heavy Wood Twin Crates + ±15° Triangular A-Frame Trestles (Photo-Verified 99753/99754!)
+  // West pair: Mod 61 split across twin 2x4 side-by-side heavy vertical crates (South & North) with sandbagged firing box on centerline!
+  buildRack({ modId: '60', x: 648, z: -7.2, cols: 2, rows: 6, angleDeg: -15, caliber: 6, paintHex: 0xa4784a, zoneName: '6" South A-Frame (-15° · 99753)', isAFrame: true });
+  buildRack({ modId: '62', x: 648, z:  0.0, cols: 2, rows: 4, angleDeg: 0,   caliber: 6, paintHex: 0x6b533b, zoneName: '6" Center Seam Crate (62 · 99753)' });
+  buildRack({ modId: '63', x: 648, z:  7.2, cols: 2, rows: 6, angleDeg: 15,  caliber: 6, paintHex: 0xa4784a, zoneName: '6" North A-Frame (+15° · 99753)', isAFrame: true });
+  buildRack({ modId: '61', x: 666, z: -4.8, cols: 2, rows: 4, angleDeg: 0,   caliber: 6, paintHex: 0xb08452, zoneName: '6" Twin Vertical Crates (61 · 99753)' });
+  // Second half of Mod 61 (North twin 2x4 heavy crate + sandbagged center firing box & fanning yellow e-match leads)
+  (() => {
+    const g61n = new THREE.Group();
+    g61n.position.set(666, 22, 4.8);
+    const tubeR = 6 * 0.055, tubeH = 1.65 + 6 * 0.28, pitch = tubeR * 2.55;
+    const lenX = 4 * pitch + 0.6, widZ = 2 * pitch + 0.6;
+    const pMat = new THREE.MeshStandardMaterial({ color: 0xb08452, roughness: 0.82 });
+    const base = new THREE.Mesh(new THREE.BoxGeometry(lenX, 0.25, widZ), matWood); base.position.y = 0.125;
+    const s1 = new THREE.Mesh(new THREE.BoxGeometry(lenX, tubeH * 0.65, 0.18), pMat); s1.position.set(0, tubeH * 0.36, widZ / 2);
+    const s2 = s1.clone(); s2.position.z = -widZ / 2;
+    const e1 = new THREE.Mesh(new THREE.BoxGeometry(0.18, tubeH * 0.58, widZ), matWood); e1.position.set(lenX / 2, tubeH * 0.34, 0);
+    const e2 = e1.clone(); e2.position.x = -lenX / 2;
+    g61n.add(base, s1, s2, e1, e2);
+    const tGeo = new THREE.CylinderGeometry(tubeR, tubeR, tubeH, 8);
+    const hex2 = '89ABCDEF';
+    let k = 0;
+    for (let r = 0; r < 4; r++) {
+      for (let c = 0; c < 2; c++) {
+        const tx = -((4 - 1) * pitch) / 2 + r * pitch;
+        const tz = -((2 - 1) * pitch) / 2 + c * pitch;
+        const tm = new THREE.Mesh(tGeo, matHDPE);
+        tm.position.set(tx, tubeH / 2 + 0.15, tz);
+        g61n.add(tm);
+        const addr = '61-' + hex2[k++];
+        tubeRegistry[addr] = {
+          addr, rackModId: '61',
+          getWorldPos: () => { g61n.updateMatrixWorld(true); return new THREE.Vector3(tx, tubeH + 0.25, tz).applyMatrix4(g61n.matrixWorld); },
+          getDir: () => new THREE.Vector3(0, 1, 0)
+        };
+      }
+    }
+    const hit = new THREE.Mesh(new THREE.BoxGeometry(lenX + 1.2, tubeH + 1.2, widZ + 1.2), new THREE.MeshBasicMaterial({ visible: false }));
+    hit.position.y = tubeH / 2; hit.userData = { modId: '61' }; g61n.add(hit); rackClickables.push(hit);
+    racksGroup.add(g61n);
+    if (moduleRegistry['61'] && moduleRegistry['61'].hl) {
+      moduleRegistry['61'].hl.scale.set(1.15, 1.0, 5.2);
+      moduleRegistry['61'].hl.position.z = 4.8;
+    }
 
-  // Finale FAN Zones: 70/74 Blue-Framed 2.5", 71/72 Long Green 3" Troughs, 73 Yellow Uprights (99577/99578!)
-  buildFanRack({ modId: '70', x: 748, z: -4.5, chainCount: 5, caliber: 2.5, paintHex: 0x2563eb, zoneName: 'Finale 2.5" Blue FAN (70)', activeChains: ['70-0','70-1','70-2','70-3','70-4'] });
-  buildFanRack({ modId: '74', x: 748, z: 4.5, chainCount: 5, caliber: 2.5, paintHex: 0x2563eb, zoneName: 'Finale 2.5" Blue FAN (74)' });
-  buildFanRack({ modId: '71', x: 796, z: -4.6, chainCount: 10, caliber: 3, paintHex: 0x245943, zoneName: 'Finale 3" Green Trough (71)', activeChains: ['71-0','71-1','71-2','71-3','71-4','71-5','71-6','71-7','71-8','71-9'] });
-  buildFanRack({ modId: '72', x: 796, z: 4.6, chainCount: 8, caliber: 3, paintHex: 0x245943, zoneName: 'Finale 3" Green Trough (72)' });
-  buildFanRack({ modId: '73', x: 848, z: 0.0, chainCount: 4, caliber: 2.5, paintHex: 0xdcc54a, zoneName: 'Finale 73 Yellow Uprights' });
+    // Sandbagged center firing box between twin 61 crates + yellow e-match web + North rail trash bin/bench/pallets (99753/99754)
+    const sbMat = new THREE.MeshStandardMaterial({ color: 0x6b6750, roughness: 0.92 });
+    const sb6 = new THREE.Mesh(new THREE.BoxGeometry(1.5, 0.75, 2.4), sbMat);
+    sb6.position.set(666.5, 22.38, 0.0);
+    racksGroup.add(sb6);
+    const yWire = new THREE.LineBasicMaterial({ color: 0xfacc15 });
+    for (const [tx, tz] of [[666, -4.8], [666, 4.8], [648, -6.8], [648, 0], [648, 6.8]]) {
+      racksGroup.add(new THREE.Line(new THREE.BufferGeometry().setFromPoints([
+        new THREE.Vector3(666.5, 22.4, 0), new THREE.Vector3(tx, 22.2, tz), new THREE.Vector3(tx, 25.0, tz)
+      ]), yWire));
+    }
+    // North rail props at 6" zone (99753/99754): beige bin, bench, empty leaned pallets
+    const bin6 = new THREE.Mesh(new THREE.BoxGeometry(2.6, 4.1, 2.2), new THREE.MeshStandardMaterial({ color: 0xe7dfc8, roughness: 0.78 }));
+    bin6.position.set(636, 24.05, 10.6);
+    const pal6 = new THREE.Mesh(new THREE.BoxGeometry(4.2, 3.0, 0.45), matWood);
+    pal6.position.set(652, 23.5, 11.4); pal6.rotation.x = -0.25;
+    racksGroup.add(bin6, pal6);
+  })();
+
+  // White/Black Pier Centerline Fire Standpipes (Buffer Deck 99757/99758 & Roundhouse Apron 99755/99756)
+  (() => {
+    const spW = new THREE.MeshStandardMaterial({ color: 0xe2e8f0, roughness: 0.4 });
+    const spB = new THREE.MeshStandardMaterial({ color: 0x1e293b, roughness: 0.6 });
+    for (const sx of [708, 882]) {
+      const p1 = new THREE.Mesh(new THREE.CylinderGeometry(0.32, 0.35, 2.3, 10), spW);
+      p1.position.set(sx, 23.15, 0);
+      const band = new THREE.Mesh(new THREE.CylinderGeometry(0.36, 0.36, 0.55, 10), spB);
+      band.position.set(sx, 23.4, 0);
+      racksGroup.add(p1, band);
+    }
+    // Twin South beige trash enclosures right beside Finale Rack 70 (Photo 99755!)
+    const binMatF = new THREE.MeshStandardMaterial({ color: 0xe7dfc8, roughness: 0.78 });
+    for (const bx of [744, 750]) {
+      const b = new THREE.Mesh(new THREE.BoxGeometry(2.6, 4.1, 2.2), binMatF);
+      b.position.set(bx, 24.05, -10.6);
+      racksGroup.add(b);
+    }
+    // Sandbagged firing modules at East end of 70 & inner edge of 74 + trunk cable down centerline (Photos 99755/99756)
+    const sbF = new THREE.MeshStandardMaterial({ color: 0x4b5346, roughness: 0.92 });
+    const b70 = new THREE.Mesh(new THREE.BoxGeometry(1.5, 0.72, 2.4), sbF); b70.position.set(740.5, 22.36, -5.0);
+    const b74 = new THREE.Mesh(new THREE.BoxGeometry(2.2, 0.72, 1.4), sbF); b74.position.set(774.5, 22.36, 1.4);
+    racksGroup.add(b70, b74);
+  })();
+
+  // Finale FAN Zones — Photo-Verified 99755/99756:
+  // 70 (South Blue 2.5" w/ red+white QM), 74 (LONG North Blue 2.5" 14-chain red QM), 71/72 (Mid 3" Green/Wood), 73 (Center Yellow Uprights) + Far-West South Finale
+  buildFanRack({ modId: '70', x: 748, z: -5.0, chainCount: 5,  caliber: 2.5, paintHex: 0x2563eb, zoneName: 'Finale 2.5" Blue FAN (Chalk 70 · 99755)', activeChains: ['70-0','70-1','70-2','70-3','70-4'], whiteQm: true, chalkLabel: '70' });
+  buildFanRack({ modId: '74', x: 766, z:  5.0, chainCount: 14, caliber: 2.5, paintHex: 0x2563eb, zoneName: 'Finale Long Blue FAN (Chalk 74 · 99755)', chalkLabel: '74' });
+  buildFanRack({ modId: '71', x: 796, z: -5.0, chainCount: 10, caliber: 3,   paintHex: 0x245943, zoneName: 'Finale 3" Green Trough (71 · 99755)', activeChains: ['71-0','71-1','71-2','71-3','71-4','71-5','71-6','71-7','71-8','71-9'] });
+  buildFanRack({ modId: '72', x: 816, z:  5.0, chainCount: 8,  caliber: 3,   paintHex: 0x245943, zoneName: 'Finale 3" Green Trough (72 · 99755)' });
+  buildFanRack({ modId: '73', x: 822, z:  0.0, chainCount: 4,  caliber: 3,   paintHex: 0xdcc54a, zoneName: 'Finale 73 Center Yellow Uprights (99755)', upright: true, chalkLabel: '73' });
+  buildFanRack({ modId: '71W',x: 844, z: -5.0, chainCount: 6,  caliber: 2.5, paintHex: 0x9c7a4e, zoneName: 'Finale Far-West South Trough (99755)' });
 
   // =========================================================================
   // 6. OVERLAYS: 3D BURST ENVELOPE CAGE, PA COPYRIGHT RING, CROWDS, TRIPOD RIG
@@ -1393,10 +1718,10 @@
     '5':   { f: 111.0,ap: 2.9, label: '5x',   desc: '111mm f/2.9 OIS' }
   };
   const SPOTS = {
-    '13sand':   { name: 'Mode A: 13th St Beach Control', x: 140, z: 230, lens: '0.6', pitch: 25.0, yaw: 0, shutter: 90 },
-    '16sand':   { name: 'Mode B: 16th St Damp Sand',     x: 220, z: 920, lens: '1',   pitch: 18.5, yaw: 0, shutter: 125 },
+    '13sand':   { name: 'Mode A: 13th St (Retreat x=50)', x: 50, z: 230, lens: '0.6', pitch: 29.0, yaw: 0, shutter: 125 },
+    '16sand':   { name: 'Mode B: 16th St Damp Sand',     x: 220, z: 920, lens: '1',   pitch: 21.0, yaw: 0, shutter: 250 },
     '15strand': { name: '15th St Strand Wall',           x: 0,   z: 690, lens: '1',   pitch: 19.5, yaw: 0, shutter: 125 },
-    '15sand':   { name: 'North Pier Gate (~100ft N)',    x: 20,  z: 100, lens: '0.6', pitch: 25.0, yaw: 0, shutter: 90 },
+    '15sand':   { name: 'North Pier Gate (~100ft N)',    x: 20,  z: 100, lens: '0.6', pitch: 29.0, yaw: 0, shutter: 125 },
     '10south':  { name: '10th St South Sand (Downwind)', x: 200, z: -440,lens: '1',   pitch: 20.0, yaw: 0, shutter: 125 }
   };
 
@@ -1406,12 +1731,12 @@
     lens: '1', shutter: 180, iso: 50, wb: 4000,
     pitch: 18.5, yawOff: 0, eis: false, infFocus: true,
     lowTide: true, crowdUp: true, showPA: true, showCage: true, showFrustum: true,
-    windSpeed: 7, windFromDeg: 45 // Live Dec 13 7pm: 7 mph from NE (45 deg)
+    windSpeed: 5, windFromDeg: 0 // NWS Dec 13 2:16 PM update -> 7pm: North wind ~5 mph (0 deg, very dry)
   };
 
   const ENV_TARGETS = [
     { name: 'Roundhouse',  x: 928, y: 45,  z: 0 },
-    { name: '3"/Cakes',    x: 260, y: 24,  z: 0 },
+    { name: '3"/Cakes',    x: 238, y: 24,  z: 4 },
     { name: '4" N-Wing',   x: 410, y: 390, z: 200 },
     { name: '6" Apex',     x: 670, y: 765, z: 0 },
     { name: '6" N-Wing',   x: 670, y: 742, z: 155 },
@@ -1502,11 +1827,19 @@
 
     // 6-Metric Composite Shot Score
     const frameScore = Math.max(25, 100 - clippedCount * 22 - tightCount * 6);
-    // Smoke clearance: windFromDeg=45 (NE) -> drifts SW (toward -Z South & +X offshore)
-    const driftDeg = (state.windFromDeg + 180) % 360;
+    // Smoke clearance (exact pier vector): +X = 246° (West/Offshore), +Z = 336° (North)
+    const driftRad = THREE.MathUtils.degToRad((state.windFromDeg + 180) % 360);
+    const driftRel = driftRad - THREE.MathUtils.degToRad(246);
+    const driftZ = Math.sin(driftRel); // < 0 means drifting South (-Z)
+    const driftX = Math.cos(driftRel); // < 0 means drifting Onshore (-X)
     const isSouth = state.z < 0;
-    const windPushesSouth = (driftDeg > 135 && driftDeg < 305);
-    const smokeScore = (state.windSpeed === 0) ? 70 : ((isSouth && windPushesSouth) ? 28 : (state.z > 200 ? 100 : 78));
+    const windPushesSouth = driftZ < -0.15;
+    const windPushesNorth = driftZ > 0.15;
+    let smokeScore = 88;
+    if (state.windSpeed === 0) smokeScore = 65;
+    else if ((isSouth && windPushesSouth) || (!isSouth && windPushesNorth)) smokeScore = 24;
+    else if (driftX < -0.2 && state.x < 160 && Math.abs(state.z) < 260) smokeScore = 84; // slight onshore low-cake drift
+    else smokeScore = (Math.abs(state.z) > 200 ? 100 : 88);
     // Crowd obstruction: Strand & upper dry sand (x < 135) get blocked when 6:59 PM Crowd Stands Up
     const crowdScore = (!state.crowdUp) ? 100 : (state.x >= 160 ? 100 : (state.x <= 20 ? 58 : 74));
     // Wet-sand mirror reflection score
@@ -1808,8 +2141,8 @@
     if (/scream|whistl/i.test(cue.desc)) audio.whistle();
     spawnSkyFlash(origin.x, origin.y + 6, origin.z, 0xffd27d, 2.2, 0.14);
 
-    // True-scale burst height: 3"~310ft, 4"~410ft, 5"~510ft, 6"~615ft above deck
-    const targetH = (cal * 98 + 25) * scaleMul;
+    // True-scale burst height: Cakes (0.5"-1.25") ~115-210ft, 3"~310ft, 4"~410ft, 5"~510ft, 6"~615ft above deck
+    const targetH = (cue.pos === 'Cakes') ? ((105 + cal * 78) * scaleMul) : ((cal * 98 + 25) * scaleMul);
     const g = 75;
     const fuse = 1.15 + cal * 0.16;
     const v0 = (targetH + 0.5 * g * fuse * fuse) / fuse;
@@ -1827,15 +2160,71 @@
     const tube = tubeRegistry[cue.addr];
     if (tube && tube.shellMesh) tube.shellMesh.visible = false;
     if (cue.pos === 'Cakes') {
-      const o = tube ? tube.getWorldPos() : new THREE.Vector3(255, 24, 0);
-      for (let v = 0; v < 10; v++) {
+      const pat = (tube && tube.pattern) ? tube.pattern : 'assorted_fan';
+      const basePos = (lat = 0) => tube ? tube.getWorldPos(lat) : new THREE.Vector3(260, 23.3, lat);
+      const fireCakeShot = (delay, angZDeg, scMul = 0.85, latOff = 0, customCue = cue) => {
         scheduled.push({
-          delay: v * 0.22,
+          delay,
           fn: () => {
-            const d = new THREE.Vector3(0, 1, Math.sin(v * 0.9) * 0.34).normalize();
-            launchShell(o, d, cue, 0.55);
+            const rad = THREE.MathUtils.degToRad(angZDeg);
+            const d = new THREE.Vector3((Math.random() - 0.5) * 0.08, Math.cos(rad), Math.sin(rad)).normalize();
+            launchShell(basePos(latOff), d, customCue, scMul);
           }
         });
+      };
+
+      if (pat === 'green_crossette') {
+        // 21-1: 25s 1.25" Green Crossette (4/1) — 5 crisp paced volleys on cleated stabilizer base
+        for (let r = 0; r < 5; r++) {
+          for (let c = 0; c < 3; c++) {
+            fireCakeShot(r * 1.15 + c * 0.14, (c - 1) * 7, 1.05, (c - 1) * 0.3);
+          }
+        }
+      } else if (pat === 'red_willow' || pat === 'brocade_horsetail') {
+        // 21-0 (100s Red Glittering Willow) & 21-4 (100s Brocade Crown Horse Tail) — rapid 1" straight/slight-spread barrage
+        for (let v = 0; v < 22; v++) {
+          fireCakeShot(v * 0.32, (Math.random() - 0.5) * 14, 0.92, (Math.random() - 0.5) * 1.6);
+        }
+      } else if (pat === 'double_z_cross') {
+        // 21-2: 300s Silver Lion Red Crossette Double Z — sweeping left-to-right-to-left Z pattern
+        for (let pass = 0; pass < 4; pass++) {
+          for (let s = 0; s < 7; s++) {
+            const frac = (pass % 2 === 0) ? (s / 6) : (1 - s / 6);
+            const ang = (frac * 2 - 1) * 28;
+            fireCakeShot(pass * 1.55 + s * 0.16, ang, 0.86, (frac * 2 - 1) * 1.2);
+          }
+        }
+      } else if (pat === 'rw_chrys_fan') {
+        // 21-3: 300s Red White Glittering Chrysanthemum (fan) — 5-wide simultaneous fan salvos
+        for (let w = 0; w < 6; w++) {
+          for (let k = -2; k <= 2; k++) {
+            fireCakeShot(w * 1.25 + Math.abs(k) * 0.03, k * 14, 0.90, k * 0.65);
+          }
+        }
+      } else if (pat === 'whistle_salute_fan') {
+        // 21-7: 600s Whistling & Salute (Change To Crackling) (Fan) — rapid whistling sweeps + crackling salute fan finale
+        const whistleCue = { ...cue, desc: 'Whistling Silver Comet Crackling' };
+        const saluteCue  = { ...cue, desc: 'Titanium Salute Report Crackling' };
+        for (let w = 0; w < 6; w++) {
+          for (let k = -2; k <= 2; k++) {
+            const isEnd = w >= 4;
+            fireCakeShot(w * 0.85 + (k + 2) * 0.06, k * 15, isEnd ? 0.96 : 0.78, k * 0.6, isEnd ? saluteCue : whistleCue);
+          }
+        }
+      } else if (pat === 'flying_dragon') {
+        // 21-9: 300s Color Flying Dragon (H) — darting wide-angle multicolor dragon/tourbillon bursts
+        for (let w = 0; w < 7; w++) {
+          for (let k = -1; k <= 1; k++) {
+            fireCakeShot(w * 0.78 + (k + 1) * 0.09, k * 20 + (Math.random() - 0.5) * 8, 0.88, k * 0.8);
+          }
+        }
+      } else {
+        // 21-5 (600s Brocade Blue Fan), 21-6 (600s Purple Brocade), 21-8 (600s Assorted Stars Fan) — dense sweeping 600s fan walls
+        for (let w = 0; w < 7; w++) {
+          for (let k = -2; k <= 2; k++) {
+            fireCakeShot(w * 0.72 + (w % 2 === 0 ? k + 2 : 2 - k) * 0.055, k * 15, 0.86, k * 0.65);
+          }
+        }
       }
     } else if (cue.dev === 10 || cue.ang === 'FAN') {
       for (let i = 0; i < 10; i++) {
@@ -1853,6 +2242,15 @@
       const o = tube ? tube.getWorldPos() : new THREE.Vector3(420, 25, 0);
       const d = tube ? tube.getDir() : new THREE.Vector3(0, 1, 0);
       launchShell(o, d, cue, 1.0);
+    }
+    if (cue.addr.startsWith('46-') || cue.addr.startsWith('48-')) {
+      const b = document.getElementById('my-rack-banner');
+      if (b) {
+        b.textContent = `🎯 MY RACK ${cue.addr.slice(0,2)} · ${cue.addr} — ${cue.desc} (${cue.ts.slice(0,7)})`;
+        b.style.display = 'block';
+        clearTimeout(window._myRackTimer);
+        window._myRackTimer = setTimeout(() => { b.style.display = 'none'; }, 3200);
+      }
     }
     if (updateHud) {
       document.getElementById('ticker').innerHTML = `<span class="tag">#${cue.id} · ${cue.addr}</span><b>${cue.sz}</b> ${cue.desc} <span style="color:var(--muted)">(${cue.pos})</span>`;
@@ -1875,8 +2273,9 @@
     const cv = document.getElementById('tick-canvas'), ctx = cv.getContext('2d');
     CUES.forEach(c => {
       const x = ((c.t - MIN_T) / (MAX_T - MIN_T)) * cv.width;
-      ctx.fillStyle = c.pos.startsWith('Finale') ? '#ec4899' : (c.pos === 'Cakes' ? '#22c55e' : (c.pos.startsWith('6') ? '#38bdf8' : (c.pos.startsWith('5') ? '#a855f7' : (c.pos.startsWith('4') ? '#facc15' : '#f43f5e'))));
-      ctx.fillRect(x, 2, 2, cv.height - 4);
+      const isMy = c.addr.startsWith('46-') || c.addr.startsWith('48-');
+      ctx.fillStyle = isMy ? '#ffffff' : (c.pos.startsWith('Finale') ? '#ec4899' : (c.pos === 'Cakes' ? '#22c55e' : (c.pos.startsWith('6') ? '#38bdf8' : (c.pos.startsWith('5') ? '#a855f7' : (c.pos.startsWith('4') ? '#facc15' : '#f43f5e')))));
+      ctx.fillRect(x, isMy ? 0 : 2, isMy ? 3 : 2, isMy ? cv.height : cv.height - 4);
     });
   })();
 
@@ -1889,9 +2288,34 @@
     b.onclick = () => { audio.unlock(); seekTo(ch.t); setPlaying(true); };
     chapBar.appendChild(b);
   });
+  [
+    { label: '⭐ Rack 46 (08:16)', t: 496.0 },
+    { label: '⭐ Rack 48 (12:59)', t: 779.0 }
+  ].forEach(ch => {
+    const b = document.createElement('button');
+    b.className = 'chap-pill';
+    b.style.borderColor = '#fbbf24'; b.style.color = '#fbbf24';
+    b.textContent = ch.label;
+    b.onclick = () => { audio.unlock(); seekTo(ch.t); setPlaying(true); };
+    chapBar.appendChild(b);
+  });
+  (() => {
+    const b = document.createElement('button');
+    b.className = 'chap-pill';
+    b.style.borderColor = '#38bdf8'; b.style.color = '#38bdf8';
+    b.textContent = '🔥 Solo 46 & 48 (32)';
+    b.onclick = () => {
+      audio.unlock(); setPlaying(false);
+      const mine = CUES.filter(c => c.addr.startsWith('46-') || c.addr.startsWith('48-'));
+      mine.forEach((c, i) => scheduled.push({ delay: i * 1.15, fn: () => triggerCue(c, true) }));
+    };
+    chapBar.appendChild(b);
+  })();
 
   function seekTo(t) {
     showTime = Math.max(MIN_T, Math.min(MAX_T, t));
+    activeShells.length = 0;
+    scheduled.length = 0;
     firedSet.clear();
     CUES.forEach(c => {
       if (c.t < showTime) firedSet.add(c.id);
@@ -1986,8 +2410,9 @@
   // Test Finale Peak (16:40-17:15 blitz)
   function testFinalePeak() {
     audio.unlock();
-    const peakCues = CUES.filter(c => c.t >= 1000 && c.t <= 1036).slice(0, 14);
-    peakCues.forEach((c, idx) => scheduled.push({ delay: idx * 0.14, fn: () => triggerCue(c, true) }));
+    const peakCues = CUES.filter(c => c.t >= 1000 && c.t <= 1040).sort((a, b) => a.t - b.t);
+    const sample = peakCues.filter((c, i) => c.pos.startsWith('Finale') || c.pos.startsWith('6') || i % 3 === 0).slice(0, 22);
+    sample.forEach((c, idx) => scheduled.push({ delay: idx * 0.16, fn: () => triggerCue(c, true) }));
   }
   document.getElementById('btn-test-peak').onclick = testFinalePeak;
 
@@ -2033,8 +2458,10 @@
 
   // Pier As-Built Photo Angles
   const PIER_CAMS = {
-    '73east':   { pos: [868, 29, 0],  tgt: [740, 24, 0] },
-    '61east':   { pos: [705, 29, 0],  tgt: [560, 24, 0] },
+    'finalewest': { pos: [730, 29.2, 0.2],  tgt: [850, 24.5, 0.0] },
+    'buffereast': { pos: [726, 28.8, 0.0],  tgt: [580, 24.5, 0.0] },
+    '73east':     { pos: [868, 29.0, 0.0],  tgt: [740, 24.0, 0.0] },
+    '61east':     { pos: [680, 29.2, 0.0],  tgt: [580, 24.2, 0.0] },
     '50east':   { pos: [600, 29, 0],  tgt: [460, 24, 0] },
     '40west':   { pos: [365, 29, 4],  tgt: [520, 25, 0] },
     'corridor4':    { pos: [388, 29.5, -1.5], tgt: [475, 25.0, 0] },
@@ -2043,8 +2470,11 @@
     'mod41qa':      { pos: [475, 29.5, -11.0],tgt: [482, 24.5, -5.2] },
     'mod40qa':      { pos: [509, 28.5, -10.5],tgt: [502, 24.5, -4.5] },
     '50loaded':     { pos: [512, 29.5, 4],    tgt: [580, 25, 0] },
-    '30east':   { pos: [338, 28, 0],  tgt: [220, 24, 0] },
-    'overview': { pos: [140, 420, 1480], tgt: [520, 120, 160] }
+    '30east':      { pos: [332, 28.5, -2.5], tgt: [215, 23.5, 3.0] },
+    '4awest':      { pos: [334, 28.5, 2.5],  tgt: [480, 24.5, -2.0] },
+    'cakesfront':  { pos: [265, 29.8, 3.2],  tgt: [236, 22.6, 4.5] },
+    'cakesside':   { pos: [234, 29.5, -6.5], tgt: [236, 22.6, 6.2] },
+    'overview':    { pos: [140, 420, 1480],  tgt: [520, 120, 160] }
   };
   document.querySelectorAll('#stage-btns button').forEach(b => {
     b.onclick = () => {
@@ -2086,9 +2516,10 @@
     const frag = document.createDocumentFragment();
     for (const c of CUES) {
       if (zFilter !== 'ALL') {
-        if (zFilter === 'Cakes' && c.pos !== 'Cakes') continue;
+        if (zFilter === 'MY4648' && !(c.addr.startsWith('46-') || c.addr.startsWith('48-'))) continue;
+        else if (zFilter === 'Cakes' && c.pos !== 'Cakes') continue;
         else if (zFilter === 'Finale' && !c.pos.startsWith('Finale')) continue;
-        else if (!['Cakes', 'Finale'].includes(zFilter) && !c.pos.startsWith(zFilter)) continue;
+        else if (!['MY4648', 'Cakes', 'Finale'].includes(zFilter) && !c.pos.startsWith(zFilter)) continue;
       }
       if (q && !(String(c.id).includes(q) || c.addr.toLowerCase().includes(q) || c.desc.toLowerCase().includes(q))) continue;
       const row = document.createElement('div');
@@ -2130,7 +2561,7 @@
       <div class="cue-list" id="mod-cues-ul"></div>
     `;
     const btnS = document.getElementById('btn-msalvo');
-    if (btnS && m.cues.length) btnS.onclick = () => { audio.unlock(); m.cues.forEach((c, idx) => scheduled.push({ delay: idx * 0.14, fn: () => triggerCue(c, true) })); };
+    if (btnS && m.cues.length) btnS.onclick = () => { audio.unlock(); const step = (m.id === '21') ? 1.8 : 0.14; m.cues.forEach((c, idx) => scheduled.push({ delay: idx * step, fn: () => triggerCue(c, true) })); };
     const ul = document.getElementById('mod-cues-ul');
     m.cues.forEach(c => {
       const r = document.createElement('div'); r.className = 'cue-row';
@@ -2153,7 +2584,10 @@
     if (hits.length) {
       const m = moduleRegistry[hits[0].object.userData.modId];
       hoverTip.style.display = 'block'; hoverTip.style.left = (e.clientX + 12) + 'px'; hoverTip.style.top = (e.clientY + 12) + 'px';
-      hoverTip.innerHTML = `<b>Module ${m.id}</b> · ${m.zone}<br><span style="color:var(--seafoam)">${m.caliber} · ${m.cues.length} cues (click to inspect)</span>`;
+      const ud = hits[0].object.userData;
+      hoverTip.innerHTML = ud.cakeAddr
+        ? `<b>Cake ${ud.cakeAddr}</b> (Mod 21)<br><span style="color:var(--seafoam)">${ud.cakeDesc}</span><br><span style="color:var(--muted)">Click to inspect / test-fire Mod 21</span>`
+        : `<b>Module ${m.id}</b> · ${m.zone}<br><span style="color:var(--seafoam)">${m.caliber} · ${m.cues.length} cues (click to inspect)</span>`;
       renderer.domElement.style.cursor = 'pointer';
     } else {
       hoverTip.style.display = 'none';
@@ -2182,17 +2616,15 @@
 
   // Field Card Modal + Persistent Checkboxes
   const FM_ITEMS = [
-    '6:25 PM: Camera Settings → HEVC ON (or H.264) · HDR10+/Log/APV/360 Audio OFF · Auto FPS OFF · EIS OFF · Grid+Level ON · Video Softening Med',
-    '6:30 PM: Galaxy Wearable → Buds 3 Noise Controls OFF · Do Not Disturb ON · Brightness ~30% · >12 GB free · Wear FA shirt/badge',
-    '6:45 PM: Mode A (13th St NORTH Beach Control, inside tape, low column) OR Mode B (16th St damp sand, 30–40 ft above rising wash)',
-    '6:48 PM: Pro Video → Mode A: 0.6x, ISO 50, 1/90 (30fps) or 1/125 (60fps), Rear -8..-10 dB | Mode B: 1x, ISO 50, 1/125→1/180, Rear -6 dB (NOT BT)',
-    '6:50 PM: Lock manual FOCUS 1.0 on Roundhouse Christmas tree lights while bright (MANDATORY on 0.6x) · Check WB 4000K',
-    '6:53 PM: Tilt UP +25° (Mode A, horizon ~19%) OR +18.5° (Mode B, horizon ~11%) · Lock tripod head tight',
-    '6:57 PM: Dry microfiber wipe for salt mist · Step 5 ft from tripod before keying FA radio',
-    '6:59:00 PM: Tap Record (volume key) · Stop 7:21 PM → Gallery Trim → Save as copy → Share to YouTube (Unlisted) + plug into battery bank'
+    '6:25 PM: Verify Battery >85% · ≥30 GB free · HEVC ON · High Bitrate OFF (~11 GB @ 4K60) · HDR/Log/APV/EIS/360 Audio/Camera Timeout OFF',
+    '6:30 PM: Airplane Mode ON + Wi-Fi OFF + Bluetooth OFF (if cellular stays on, pass live 2nd-phone call test under strict DND!) · Disable alarms/timers',
+    '6:45 PM: Mode A (NORTH side, landward retreat ~90 ft / x=50 or Pier Gate, inside tape, 30+ ft above rising foam, grounded ballast) OR Mode B (16th St damp sand, UW +25° for max margin or 1x +21°)',
+    '6:48 PM: Pro Video (16:9) → Mode A: UW (0.6x) UHD 60, ISO 50, FIXED 1/125s (or 1/180s), FOCUS 1.0 ∞ (Red peaking), MIC Rear -10 to -12 dB. Mode B: W (1x) FIXED 1/250s (or UW +25° @ 1/125s)',
+    '6:50 PM: Sweep WB 4000K–4500K on white Roundhouse bulbs (Auto ONLY if manual tints) · Do NOT exit Pro Video after 6:48 · Check 10s recorded clip edges & jitter!',
+    '6:55 PM: Re-check rising surf margin (30+ ft), zero A badges, yellow MIC on Rear · Dry microfiber lens wipe at 6:57 PM',
+    '6:59:00 PM: Press Volume button to Record · Confirm timer passes 00:05 · Hands-off fixed exposure (NO mid-show shutter touch!) · Stop on observed completion, NOT countdown WRAP',
+    '7:21 PM+: Preserve master original first (defer Trim/Save as Copy until master is safe & ≥30 GB headroom confirmed) · Upload when on strong signal & verify YouTube playback availability'
   ];
-  const FM_KEY = 'mb2026_master_field_chk_v1';
-  let fmState = JSON.parse(localStorage.getItem(FM_KEY) || '{}');
   function renderFM() {
     const box = document.getElementById('fm-checklist'); box.innerHTML = '';
     FM_ITEMS.forEach((txt, i) => {
@@ -2208,10 +2640,16 @@
   document.getElementById('btn-close-card').onclick = () => modalBg.classList.remove('open');
   modalBg.onclick = (e) => { if (e.target === modalBg) modalBg.classList.remove('open'); };
   document.getElementById('btn-copy-card').onclick = () => {
-    const txt = `MB HOLIDAY FIREWORKS 2026 — S26 ULTRA LOCK\nSpot: 16th St Damp Low-Tide Sand (177° S, +17.5° tilt, horizon 15%, Roundhouse lower-right 1/3)\nWeather: 59°F Clear · 7 mph NE (upwind safe) · 0.2 ft Low Tide (6:32 PM)\nApp: Samsung Camera -> Pro Video (H.264 SDR, HEVC/APV/Log/HDR10+ OFF, EIS OFF, Auto FPS OFF)\nDials: 1x (23mm f/1.4) | UHD 30 (or 60) | ISO 50 | SPEED 1/180 (or 1/125->1/180 @16:37) | FOCUS 1.0 | WB 4000K | MIC Rear -6 dB\nUpload: Gallery Trim -> Save as copy -> Share to YouTube (Unlisted) -> plug into battery bank.`;
-    navigator.clipboard.writeText(txt).then(() => {
-      const b = document.getElementById('btn-copy-card'); b.textContent = 'Copied!'; setTimeout(() => b.textContent = 'Copy Card', 1800);
-    });
+    const isUW = state.lens === '0.6';
+    const txt = isUW
+      ? `MB FIREWORKS 2026 — S26 ULTRA MODE A (AUDITED GO/NO-GO)\nPost: NORTH Beach Control (retreat ~90ft landward / Pier Gate if clear, 30+ ft above rising foam, low column + grounded ballast)\nAim: ~223°–236° SW · Tilt +29° UP (check recorded clip edges!)\nLocks: HEVC ON | High Bitrate OFF | ≥30 GB free | Battery >85% | HDR/Log/APV/EIS/360 Audio/Timeout OFF | Airplane ON + Wi-Fi/BT OFF + Alarms OFF\nPro Video (Do NOT close after 6:48): UW (0.6x) | UHD 60 | ISO 50 | FIXED 1/125s (or 1/180s) | FOCUS 1.0 ∞ | WB 4000K–4500K (verified neutral) | MIC Rear (-10 to -12 dB)\nRoll 6:59 PM (confirm >00:05) -> Stop on observed completion -> Preserve master before trim/upload.`
+      : `MB FIREWORKS 2026 — S26 ULTRA MODE B (AUDITED GO/NO-GO)\nSpot: 16th St Damp Sand (30–40 ft above rising wash) · Aim 177° S · Tilt +21° UP on 1x (OR switch to UW +25° for guaranteed 6" margin)\nLocks: HEVC ON | High Bitrate OFF | ≥30 GB free | Battery >85% | HDR/Log/APV/EIS/360 Audio/Timeout OFF | Airplane ON + Wi-Fi/BT OFF + Alarms OFF\nPro Video (Do NOT close after 6:48): W (1x) FIXED 1/250s (or UW @ 1/125s) | UHD 60 | ISO 50 | FOCUS 1.0 ∞ | WB 4000K–4500K (verified neutral) | MIC Rear (-8 to -10 dB)\nRoll 6:59 PM (confirm >00:05) -> Stop on observed completion -> Preserve master before trim/upload.`;
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(txt).then(() => {
+        const b = document.getElementById('btn-copy-card'); b.textContent = 'Copied!';
+        setTimeout(() => b.textContent = 'Copy Card', 1800);
+      }).catch(() => alert('Copy blocked by browser — take a screenshot instead.'));
+    } else { alert('Clipboard unavailable — take a screenshot instead.'); }
   };
 
   // Keyboard shortcuts
@@ -2356,8 +2794,8 @@
     const driftRad = THREE.MathUtils.degToRad((state.windFromDeg + 180) % 360);
     // Compass North (~+Z, 336° true) / Pier West (+X, 246° true)
     const relAng = driftRad - THREE.MathUtils.degToRad(246);
-    const wvx = Math.cos(relAng) * state.windSpeed * 2.1;
-    const wvz = Math.sin(relAng) * state.windSpeed * 2.1;
+    const wvx = Math.cos(relAng) * state.windSpeed * (5280 / 3600);
+    const wvz = Math.sin(relAng) * state.windSpeed * (5280 / 3600);
     for (let i = 0; i < MAX_SM; i++) {
       if (smMax[i] <= 0) continue;
       smAge[i] += dt;
