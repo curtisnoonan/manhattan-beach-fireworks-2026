@@ -253,6 +253,34 @@
     #ticker { display: none; }
     .fm-grid { grid-template-columns: 1fr; }
   }
+  /* MOBILE LAYOUT FIX (Dec 13, 2026): the desktop build pins 274px + 344px panels and a
+     400px viewfinder to the screen at once (~620px of panels on a ~410px phone = overlap).
+     On phones: topbar becomes one scrollable row, panels go full-width and stack —
+     controls sheet on top, viewfinder above the timeline, cues drawer as a full sheet. */
+  @media (max-width: 700px) {
+    #topbar { flex-wrap: nowrap; overflow-x: auto; overflow-y: hidden; scrollbar-width: none; }
+    #topbar::-webkit-scrollbar { display: none; }
+    .brand { flex: 0 0 auto; }
+    .brand span { display: none; }
+    .brand h1 { white-space: nowrap; }
+    .pill-group, .stat-chip { flex: 0 0 auto; }
+    #left-panel {
+      top: 60px; left: 8px; right: 8px; width: auto; bottom: auto;
+      max-height: calc(100vh - 60px - 118px - ((100vw - 16px) * 0.5625) - 10px);
+      max-height: calc(100dvh - 60px - 118px - ((100vw - 16px) * 0.5625) - 10px);
+    }
+    #right-drawer { top: 60px; left: 8px; right: 8px; width: auto; max-width: none; bottom: 118px; }
+    #pip-frame:not(.full-pov) {
+      left: 8px; right: 8px; width: auto; height: auto; aspect-ratio: 16 / 9; bottom: 118px;
+    }
+    #pip-frame.full-pov .vf-top-hud { top: 64px; left: 14px; right: 14px; }
+    #pip-frame.full-pov .vf-bot-hud { bottom: 118px; left: 14px; right: 14px; }
+    .vf-top-hud { font-size: 9px; }
+    .vf-dials { font-size: 9px; gap: 5px; padding: 2px 5px; }
+    #hist-canvas { width: 64px; height: 24px; }
+    .mic-meter { width: 52px; }
+    #my-rack-banner { max-width: calc(100vw - 24px); white-space: normal; text-align: center; font-size: 11px; }
+  }
 </style>
 </head>
 <body>
